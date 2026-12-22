@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate data/catalog.json and confirm generated files are in sync."""
+"""Validate the awesome-dev-tooling catalog and confirm generated files are in sync."""
 
 from __future__ import annotations
 

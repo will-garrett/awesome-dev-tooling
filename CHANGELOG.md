@@ -7,6 +7,8 @@ The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
 ### Added
 
-- Initial catalog scaffold: `data/catalog.json` as the source of truth, `data/catalog.schema.json`, standard-library generator and validator scripts, theme-aware banner and stack-map SVGs, and a GitHub Actions workflow that validates on pull requests and pushes.
-- Seed batch of 25 live-verified developer tooling entries across eleven sections: CI/CD (Dagger, Act, Woodpecker CI), Build Systems & Task Runners (Bazel, just, Nx), Containers & IaC (Terraform, Pulumi, Podman), Local Dev Environments (mise, direnv), CLI & Terminal Tools (ripgrep, fzf, Starship), Testing & Benchmarking (Playwright, k6), Linters & Formatters (Ruff, Biome), Package & Dependency Managers (uv, pnpm), Git & Code Review (lazygit, GitHub CLI), Profiling, Debugging & Observability (OpenTelemetry Collector), and Database & Migration Tooling (Atlas, golang-migrate).
+- Initial catalog scaffold: `data/catalog.json` as the source of truth, `data/catalog.schema.json`, standard-library generator and validator scripts, theme-aware stack-map SVGs, and a GitHub Actions workflow that validates on pull requests and pushes.
+- Rebranded the repository identity from `development-tooling` to `awesome-dev-tooling`, including README chrome, schema metadata, scripts, tests, and badge URLs.
+- Synthwave pixel-art hero banner at `assets/banner.jpg`, wired into the generated README.
+- Expanded the catalog to a comprehensive initial crawl of live-verified developer tooling across twelve sections: CLIs/Shells/Terminal, Editors/IDEs/LSP, Build Systems & Task Runners, Git/VCS & Code Review, Testing & Benchmarking, Linters/Formatters/SAST, Debugging/Profiling/Observability, Containers/Local Dev/Sandboxes/IaC, CI/CD & Release Automation, Package Managers & Supply-Chain Security, Databases/APIs/Network Dev Tools, and Docs & Diagramming (preserving seed entries including Dagger).
 - `CONTRIBUTING.md` with section, ecosystem, and category guidance for editing the catalog.

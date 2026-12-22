@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/will-garrett/development-tooling/blob/master/data/catalog.schema.json",
-  "title": "development-tooling catalog",
-  "description": "Source of truth for the development-tooling directory. scripts/validate.py enforces this schema, including format, pattern, enum, and additionalProperties, and rejects meta awesome-* list URLs.",
+  "$id": "https://github.com/will-garrett/awesome-dev-tooling/blob/master/data/catalog.schema.json",
+  "title": "awesome-dev-tooling catalog",
+  "description": "Source of truth for the awesome-dev-tooling curated list. scripts/validate.py enforces this schema, including format, pattern, enum, and additionalProperties, and rejects meta awesome-* list URLs.",
   "type": "object",
   "additionalProperties": false,
   "required": ["version", "entries"],
@@ -55,17 +55,18 @@
         "section": {
           "type": "string",
           "enum": [
-            "cicd",
-            "build-systems",
-            "containers-and-iac",
-            "local-dev-environments",
             "cli-and-terminal",
+            "editors-ides",
+            "build-systems",
+            "git-and-code-review",
             "testing",
             "linters-and-formatters",
-            "package-managers",
-            "git-and-code-review",
             "profiling-debugging",
-            "database-tooling"
+            "containers-and-iac",
+            "cicd",
+            "package-managers",
+            "databases-apis-network",
+            "docs-diagramming"
           ]
         },
         "ecosystem": {
