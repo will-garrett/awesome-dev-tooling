@@ -59,16 +59,16 @@ class SchemaTests(unittest.TestCase):
         )
         self.assertEqual(self.errors_for(sample_catalog(entry)), [])
 
-    def test_accepts_database_tooling_section(self) -> None:
+    def test_accepts_databases_apis_network_section(self) -> None:
         entry = sample_entry(
-            section="database-tooling",
+            section="databases-apis-network",
             ecosystem="go",
             category="library",
         )
         self.assertEqual(self.errors_for(sample_catalog(entry)), [])
 
     def test_accepts_every_catalog_section(self) -> None:
-        self.assertEqual(len(catalog.SECTIONS), 11)
+        self.assertEqual(len(catalog.SECTIONS), 12)
         for section, _title, _blurb, _icon in catalog.SECTIONS:
             entry = sample_entry(
                 id=section if len(section) >= 3 else f"{section}-id",
@@ -257,19 +257,19 @@ class RenderTests(unittest.TestCase):
         second = catalog.render_readme(data)
         self.assertEqual(first, second)
         self.assertLess(
-            first.index(section_heading("cicd", "CI/CD")),
-            first.index(section_heading("cli-and-terminal", "CLI & Terminal Tools")),
+            first.index(section_heading("cli-and-terminal", "CLIs, Shells & Terminal Tools")),
+            first.index(section_heading("cicd", "CI/CD & Release Automation")),
         )
         self.assertLess(first.index("Zeta"), first.index("Alpha"))
-        self.assertLess(first.index("(#cicd)"), first.index("## 🚀 CI/CD"))
-        self.assertIn('<a id="cicd"></a>\n\n## 🚀 CI/CD', first)
+        self.assertLess(first.index("(#cicd)"), first.index("## 🚀 CI/CD & Release Automation"))
+        self.assertIn('<a id="cicd"></a>\n\n## 🚀 CI/CD & Release Automation', first)
         self.assertIn("**[Zeta](https://example.com/zeta)**", first)
         self.assertNotIn("scripts/generate.py", first)
         self.assertNotIn("scripts/validate.py", first)
         self.assertNotIn("Maintain the index", first)
         self.assertTrue(first.endswith("\n"))
 
-    def test_render_places_database_after_profiling(self) -> None:
+    def test_render_places_docs_after_databases(self) -> None:
         data = sample_catalog(
             sample_entry(
                 id="otel",
@@ -282,10 +282,18 @@ class RenderTests(unittest.TestCase):
             sample_entry(
                 id="atlas-like",
                 name="Schema Tool",
-                section="database-tooling",
+                section="databases-apis-network",
                 category="cli",
                 ecosystem="go",
                 url="https://example.com/schema",
+            ),
+            sample_entry(
+                id="docs-site",
+                name="Docs Site",
+                section="docs-diagramming",
+                category="framework",
+                ecosystem="javascript",
+                url="https://example.com/docs",
             ),
             sample_entry(
                 id="gh",
@@ -297,29 +305,34 @@ class RenderTests(unittest.TestCase):
             ),
         )
         rendered = catalog.render_readme(data)
-        git_pos = rendered.index(section_heading("git-and-code-review", "Git & Code Review"))
+        git_pos = rendered.index(
+            section_heading("git-and-code-review", "Git, VCS & Code Review")
+        )
         profiling = rendered.index(
-            section_heading("profiling-debugging", "Profiling, Debugging & Observability")
+            section_heading("profiling-debugging", "Debugging, Profiling & Observability")
         )
-        database = rendered.index(
-            section_heading("database-tooling", "Database & Migration Tooling")
+        databases = rendered.index(
+            section_heading("databases-apis-network", "Databases, APIs & Network Dev Tools")
         )
+        docs = rendered.index(section_heading("docs-diagramming", "Docs & Diagramming"))
         self.assertLess(git_pos, profiling)
-        self.assertLess(profiling, database)
+        self.assertLess(profiling, databases)
+        self.assertLess(databases, docs)
 
-    def test_render_uses_eleven_section_order_and_titles(self) -> None:
+    def test_render_uses_twelve_section_order_and_titles(self) -> None:
         expected = [
-            ("cicd", "CI/CD"),
+            ("cli-and-terminal", "CLIs, Shells & Terminal Tools"),
+            ("editors-ides", "Editors, IDEs & Language Servers"),
             ("build-systems", "Build Systems & Task Runners"),
-            ("containers-and-iac", "Containers & IaC"),
-            ("local-dev-environments", "Local Dev Environments"),
-            ("cli-and-terminal", "CLI & Terminal Tools"),
+            ("git-and-code-review", "Git, VCS & Code Review"),
             ("testing", "Testing & Benchmarking"),
-            ("linters-and-formatters", "Linters & Formatters"),
-            ("package-managers", "Package & Dependency Managers"),
-            ("git-and-code-review", "Git & Code Review"),
-            ("profiling-debugging", "Profiling, Debugging & Observability"),
-            ("database-tooling", "Database & Migration Tooling"),
+            ("linters-and-formatters", "Linters, Formatters & Static Analysis"),
+            ("profiling-debugging", "Debugging, Profiling & Observability"),
+            ("containers-and-iac", "Containers, Local Dev, Sandboxes & IaC"),
+            ("cicd", "CI/CD & Release Automation"),
+            ("package-managers", "Package Managers & Supply-Chain Security"),
+            ("databases-apis-network", "Databases, APIs & Network Dev Tools"),
+            ("docs-diagramming", "Docs & Diagramming"),
         ]
         self.assertEqual(len(expected), len(catalog.SECTIONS))
         entries = [
@@ -344,10 +357,10 @@ class RenderTests(unittest.TestCase):
             self.assertIn(f'<a id="{section}"></a>\n\n## {icon} {title}', rendered)
         self.assertNotIn("scripts/generate.py", rendered)
         self.assertIn("[Contributing](CONTRIBUTING.md)", rendered)
-        self.assertIn('<a id="cicd"></a>\n\n## 🚀 CI/CD', rendered)
-        self.assertIn("| 🚀 [CI/CD](#cicd) | 1 |", rendered)
+        self.assertIn('<a id="cicd"></a>\n\n## 🚀 CI/CD & Release Automation', rendered)
+        self.assertIn("| 🚀 [CI/CD & Release Automation](#cicd) | 1 |", rendered)
         self.assertIn(
-            "Pipelines, programmable delivery engines, and local runners that build, test, and ship software.",
+            "Programmable CI, local runners, release/changelog automation, and GitOps deployment tools.",
             rendered,
         )
 
@@ -365,8 +378,8 @@ class RenderTests(unittest.TestCase):
         assert dagger is not None
         self.assertEqual(dagger["url"], "https://github.com/dagger/dagger")
         self.assertEqual(dagger["section"], "cicd")
-        self.assertGreaterEqual(len(entries), 18)
-        self.assertLessEqual(len(entries), 30)
+        self.assertGreaterEqual(len(entries), 100)
+        self.assertLessEqual(len(entries), 140)
 
     def test_sync_detects_readme_drift(self) -> None:
         original = catalog.README_PATH.read_text(encoding="utf-8")
@@ -412,7 +425,7 @@ class RenderTests(unittest.TestCase):
             sample_entry(
                 id="local",
                 name="Local Runtime",
-                section="local-dev-environments",
+                section="containers-and-iac",
                 category="cli",
                 ecosystem="rust",
                 url="https://example.com/local",
@@ -431,30 +444,23 @@ class RenderTests(unittest.TestCase):
         rendered = catalog.render_readme(data)
         self.assertTrue(rendered.startswith('<a id="top"></a>\n'))
         self.assertIn('<div align="center">', rendered)
-        self.assertIn("<picture>", rendered)
         self.assertIn(
-            '<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">',
+            '<img alt="Awesome Dev Tooling" src="assets/banner.jpg" width="100%">',
             rendered,
         )
-        self.assertIn(
-            '<source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">',
-            rendered,
-        )
-        self.assertIn(
-            '<img alt="development-tooling" src="assets/banner-light.svg" width="100%">',
-            rendered,
-        )
+        self.assertNotIn("banner-dark.svg", rendered)
+        self.assertNotIn("banner-light.svg", rendered)
         self.assertIn("https://awesome.re/badge-flat2.svg", rendered)
         self.assertIn("https://awesome.re", rendered)
         self.assertIn("style=flat-square", rendered)
         self.assertIn("2%20entries", rendered)
         self.assertIn("2%20sections", rendered)
         self.assertIn(
-            "https://img.shields.io/github/actions/workflow/status/will-garrett/development-tooling/validate.yml",
+            "https://img.shields.io/github/actions/workflow/status/will-garrett/awesome-dev-tooling/validate.yml",
             rendered,
         )
         self.assertIn(
-            "https://github.com/will-garrett/development-tooling/actions/workflows/validate.yml",
+            "https://github.com/will-garrett/awesome-dev-tooling/actions/workflows/validate.yml",
             rendered,
         )
         self.assertIn("2026--12--22", rendered)
@@ -473,13 +479,13 @@ class RenderTests(unittest.TestCase):
             rendered,
         )
         self.assertIn(
-            '<img alt="Dev Tooling Stack Map: Author &amp; Setup to Build &amp; Quality to Ship &amp; Collaborate to Operate &amp; Data" src="assets/stack-map-light.svg" width="100%">',
+            '<img alt="Dev Tooling Stack Map: Author &amp; Edit to Build &amp; Quality to Ship &amp; Run to Observe &amp; Document" src="assets/stack-map-light.svg" width="100%">',
             rendered,
         )
-        self.assertIn("Author &amp; Setup", rendered)
+        self.assertIn("Author &amp; Edit", rendered)
         self.assertIn("Build &amp; Quality", rendered)
-        self.assertIn("Ship &amp; Collaborate", rendered)
-        self.assertIn("Operate &amp; Data", rendered)
+        self.assertIn("Ship &amp; Run", rendered)
+        self.assertIn("Observe &amp; Document", rendered)
         self.assertIn('<a id="breakdown"></a>', rendered)
         self.assertIn("## 📊 Catalog Breakdown", rendered)
         self.assertIn("Polyglot", rendered)
@@ -492,24 +498,16 @@ class RenderTests(unittest.TestCase):
 
     def test_every_section_has_a_distinct_icon(self) -> None:
         icons = [icon for _key, _title, _blurb, icon in catalog.SECTIONS]
-        self.assertEqual(len(icons), 11)
-        self.assertEqual(len(set(icons)), 11)
+        self.assertEqual(len(icons), 12)
+        self.assertEqual(len(set(icons)), 12)
         self.assertTrue(all(icon.strip() for icon in icons))
 
-    def test_banner_svg_assets_exist_and_are_self_contained(self) -> None:
-        for name in ("banner-dark.svg", "banner-light.svg"):
-            path = catalog.ROOT / "assets" / name
-            self.assertTrue(path.is_file(), path)
-            text = path.read_text(encoding="utf-8")
-            self.assertIn('viewBox="0 0 1200 260"', text)
-            self.assertIn("development-tooling", text)
-            self.assertIn(
-                "Curated Directory of Developer Tooling for Build, Test &amp; Ship",
-                text,
-            )
-            self.assertNotIn("@import", text)
-            self.assertNotIn("fonts.googleapis", text)
-            self.assertNotIn("<script", text.lower())
+    def test_banner_jpg_asset_exists(self) -> None:
+        path = catalog.BANNER_JPG
+        self.assertTrue(path.is_file(), path)
+        self.assertGreater(path.stat().st_size, 1024)
+        header = path.read_bytes()[:3]
+        self.assertEqual(header, b"\xff\xd8\xff")
 
     def test_stack_map_svgs_are_generated_left_to_right(self) -> None:
         data = catalog.load_json(catalog.CATALOG_PATH)
@@ -528,22 +526,22 @@ class RenderTests(unittest.TestCase):
         self.assertEqual(light_root.attrib.get("viewBox", "").split()[0:3], ["0", "0", "1200"])
 
         for svg in (dark, light):
-            self.assertIn("Author &amp; Setup", svg)
+            self.assertIn("Author &amp; Edit", svg)
             self.assertIn("Build &amp; Quality", svg)
-            self.assertIn("Ship &amp; Collaborate", svg)
-            self.assertIn("Operate &amp; Data", svg)
-            self.assertLess(svg.index("Author &amp; Setup"), svg.index("Build &amp; Quality"))
+            self.assertIn("Ship &amp; Run", svg)
+            self.assertIn("Observe &amp; Document", svg)
+            self.assertLess(svg.index("Author &amp; Edit"), svg.index("Build &amp; Quality"))
             self.assertLess(
                 svg.index("Build &amp; Quality"),
-                svg.index("Ship &amp; Collaborate"),
+                svg.index("Ship &amp; Run"),
             )
             self.assertLess(
-                svg.index("Ship &amp; Collaborate"),
-                svg.index("Operate &amp; Data"),
+                svg.index("Ship &amp; Run"),
+                svg.index("Observe &amp; Document"),
             )
-            self.assertIn("CI/CD", svg)
-            self.assertIn("Local Dev", svg)
-            self.assertIn("Database Tooling", svg)
+            self.assertIn("CI/CD &amp; Release", svg)
+            self.assertIn("Editors &amp; IDEs", svg)
+            self.assertIn("Docs &amp; Diagrams", svg)
             self.assertNotIn("@import", svg)
             self.assertNotIn("fonts.googleapis", svg)
             self.assertNotIn("<script", svg.lower())
@@ -596,7 +594,7 @@ class RenderTests(unittest.TestCase):
         catalog.STACK_LAYERS = original_layers[:-1] + [
             (
                 "operate",
-                "Operate & Data",
+                "Observe & Document",
                 original_layers[-1][2]
                 + [
                     ("example-extra-section", "Extra"),
@@ -641,14 +639,15 @@ class RenderTests(unittest.TestCase):
             self.assertNotIn(phrase, readme)
         self.assertNotIn("```mermaid", readme)
         self.assertNotIn("flowchart TB", readme)
+        self.assertIn('src="assets/banner.jpg"', readme)
+        self.assertIn('alt="Awesome Dev Tooling"', readme)
         self.assertIn('srcset="assets/stack-map-dark.svg"', readme)
         self.assertIn('srcset="assets/stack-map-light.svg"', readme)
         self.assertIn('src="assets/stack-map-light.svg"', readme)
         for key, title, _blurb, icon in catalog.SECTIONS:
             self.assertIn(f'<a id="{key}"></a>', readme)
             self.assertIn(f"## {icon} {title}", readme)
-        self.assertTrue((catalog.ROOT / "assets" / "banner-dark.svg").is_file())
-        self.assertTrue((catalog.ROOT / "assets" / "banner-light.svg").is_file())
+        self.assertTrue(catalog.BANNER_JPG.is_file())
         self.assertTrue(catalog.STACK_MAP_DARK.is_file())
         self.assertTrue(catalog.STACK_MAP_LIGHT.is_file())
 

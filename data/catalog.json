@@ -3,149 +3,6 @@
   "version": 2,
   "entries": [
     {
-      "id": "dagger",
-      "name": "Dagger",
-      "section": "cicd",
-      "ecosystem": "polyglot",
-      "category": "platform",
-      "url": "https://github.com/dagger/dagger",
-      "description": "Programmable delivery engine with multi-language SDKs that builds, tests, and ships code identically on a laptop, in CI, or in the cloud.",
-      "tags": ["cicd", "pipelines", "containers", "sdk"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "act",
-      "name": "Act",
-      "section": "cicd",
-      "ecosystem": "go",
-      "category": "cli",
-      "url": "https://github.com/nektos/act",
-      "description": "Runs GitHub Actions workflows in local Docker containers so you can debug jobs and composite actions before pushing to the forge.",
-      "tags": ["github-actions", "local", "docker", "cicd"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "woodpecker",
-      "name": "Woodpecker CI",
-      "section": "cicd",
-      "ecosystem": "go",
-      "category": "engine",
-      "url": "https://github.com/woodpecker-ci/woodpecker",
-      "description": "Self-hostable CI/CD engine that runs pipeline steps in containers and plugs into GitHub, GitLab, Gitea, and Forgejo with a small agent model.",
-      "tags": ["cicd", "self-hosted", "pipelines", "containers"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "bazel",
-      "name": "Bazel",
-      "section": "build-systems",
-      "ecosystem": "polyglot",
-      "category": "engine",
-      "url": "https://github.com/bazelbuild/bazel",
-      "description": "Hermetic, multi-language build system with fine-grained caching and remote execution for large monorepos and reproducible CI builds.",
-      "tags": ["build", "monorepo", "caching", "hermetic"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "just",
-      "name": "just",
-      "section": "build-systems",
-      "ecosystem": "rust",
-      "category": "cli",
-      "url": "https://github.com/casey/just",
-      "description": "Command runner that stores project recipes in a justfile, with clearer syntax than Make and strong defaults for everyday developer tasks.",
-      "tags": ["task-runner", "justfile", "cli", "recipes"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "nx-monorepo",
-      "name": "Nx",
-      "section": "build-systems",
-      "ecosystem": "javascript",
-      "category": "framework",
-      "url": "https://github.com/nrwl/nx",
-      "description": "Monorepo toolkit that graphs project dependencies, caches task outputs, and distributes affected builds and tests across CI workers.",
-      "tags": ["monorepo", "build", "caching", "typescript"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "terraform",
-      "name": "Terraform",
-      "section": "containers-and-iac",
-      "ecosystem": "polyglot",
-      "category": "tool",
-      "url": "https://github.com/hashicorp/terraform",
-      "description": "Declarative infrastructure-as-code CLI that plans and applies provider-backed resources with a reviewable state model across clouds.",
-      "tags": ["iac", "infrastructure", "providers", "state"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "pulumi",
-      "name": "Pulumi",
-      "section": "containers-and-iac",
-      "ecosystem": "polyglot",
-      "category": "framework",
-      "url": "https://github.com/pulumi/pulumi",
-      "description": "Infrastructure-as-code platform that defines cloud resources in real languages such as TypeScript, Python, Go, and C# instead of a DSL.",
-      "tags": ["iac", "cloud", "sdk", "typescript"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "podman",
-      "name": "Podman",
-      "section": "containers-and-iac",
-      "ecosystem": "polyglot",
-      "category": "runtime",
-      "url": "https://github.com/containers/podman",
-      "description": "Daemonless OCI container and pod manager with Docker-compatible commands, rootless mode, and Kubernetes YAML generation.",
-      "tags": ["containers", "oci", "rootless", "pods"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "mise",
-      "name": "mise",
-      "section": "local-dev-environments",
-      "ecosystem": "rust",
-      "category": "cli",
-      "url": "https://github.com/jdx/mise",
-      "description": "Polyglot runtime and tool version manager that also loads project env files and runs tasks, replacing scattered asdf plugins and shell hooks.",
-      "tags": ["versions", "runtime", "env", "tasks"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "direnv",
-      "name": "direnv",
-      "section": "local-dev-environments",
-      "ecosystem": "go",
-      "category": "cli",
-      "url": "https://github.com/direnv/direnv",
-      "description": "Shell extension that loads and unloads environment variables from authorized .envrc files as you enter and leave project directories.",
-      "tags": ["env", "shell", "dotenv", "per-project"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
       "id": "ripgrep",
       "name": "ripgrep",
       "section": "cli-and-terminal",
@@ -153,7 +10,12 @@
       "category": "cli",
       "url": "https://github.com/BurntSushi/ripgrep",
       "description": "Recursive regex search that respects .gitignore by default, skips binaries, and stays fast enough to replace everyday grep and ag usage.",
-      "tags": ["search", "regex", "gitignore", "cli"],
+      "tags": [
+        "search",
+        "regex",
+        "gitignore",
+        "cli"
+      ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
       "status": "active"
@@ -166,7 +28,12 @@
       "category": "cli",
       "url": "https://github.com/junegunn/fzf",
       "description": "General-purpose fuzzy finder for the terminal that filters stdin interactively and integrates with shells, editors, and git workflows.",
-      "tags": ["fuzzy-find", "shell", "navigation", "cli"],
+      "tags": [
+        "fuzzy-find",
+        "shell",
+        "navigation",
+        "cli"
+      ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
       "status": "active"
@@ -179,85 +46,588 @@
       "category": "cli",
       "url": "https://github.com/starship/starship",
       "description": "Cross-shell prompt that shows git status, language runtimes, and other context modules with low latency on every prompt redraw.",
-      "tags": ["prompt", "shell", "git", "cross-shell"],
+      "tags": [
+        "prompt",
+        "shell",
+        "git",
+        "cross-shell"
+      ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
       "status": "active"
     },
     {
-      "id": "playwright",
-      "name": "Playwright",
-      "section": "testing",
+      "id": "nushell",
+      "name": "Nushell",
+      "section": "cli-and-terminal",
+      "ecosystem": "rust",
+      "category": "runtime",
+      "url": "https://github.com/nushell/nushell",
+      "description": "Structured shell that pipes tables and records instead of opaque text, with built-in commands for filtering and transforming data.",
+      "tags": [
+        "shell",
+        "structured-data",
+        "pipelines",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "fish-shell",
+      "name": "fish",
+      "section": "cli-and-terminal",
+      "ecosystem": "polyglot",
+      "category": "runtime",
+      "url": "https://github.com/fish-shell/fish-shell",
+      "description": "User-friendly interactive shell with autosuggestions, syntax highlighting, and sane scripting defaults without heavy configuration.",
+      "tags": [
+        "shell",
+        "autosuggest",
+        "interactive",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "zellij",
+      "name": "Zellij",
+      "section": "cli-and-terminal",
+      "ecosystem": "rust",
+      "category": "runtime",
+      "url": "https://github.com/zellij-org/zellij",
+      "description": "Terminal workspace multiplexer with layouts, floating panes, and a plugin system for session-oriented development workflows.",
+      "tags": [
+        "multiplexer",
+        "terminal",
+        "panes",
+        "sessions"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "tmux",
+      "name": "tmux",
+      "section": "cli-and-terminal",
+      "ecosystem": "polyglot",
+      "category": "runtime",
+      "url": "https://github.com/tmux/tmux",
+      "description": "Terminal multiplexer that keeps sessions alive across disconnects and splits windows into panes for parallel CLI work.",
+      "tags": [
+        "multiplexer",
+        "sessions",
+        "terminal",
+        "panes"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "alacritty",
+      "name": "Alacritty",
+      "section": "cli-and-terminal",
+      "ecosystem": "rust",
+      "category": "runtime",
+      "url": "https://github.com/alacritty/alacritty",
+      "description": "GPU-accelerated terminal emulator focused on speed and simplicity, with cross-platform configuration via a TOML file.",
+      "tags": [
+        "terminal",
+        "gpu",
+        "emulator",
+        "cross-platform"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "wezterm",
+      "name": "WezTerm",
+      "section": "cli-and-terminal",
+      "ecosystem": "rust",
+      "category": "runtime",
+      "url": "https://github.com/wezterm/wezterm",
+      "description": "GPU-accelerated terminal emulator and multiplexer with Lua configuration, panes, tabs, and SSH integration in one binary.",
+      "tags": [
+        "terminal",
+        "multiplexer",
+        "lua",
+        "gpu"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "bat",
+      "name": "bat",
+      "section": "cli-and-terminal",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/sharkdp/bat",
+      "description": "cat replacement that adds syntax highlighting, Git integration, and paging so file previews stay readable in the terminal.",
+      "tags": [
+        "viewer",
+        "syntax",
+        "git",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "fd-find",
+      "name": "fd",
+      "section": "cli-and-terminal",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/sharkdp/fd",
+      "description": "User-friendly find alternative with sensible defaults, colorized output, and fast recursive filename search.",
+      "tags": [
+        "find",
+        "search",
+        "files",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "eza",
+      "name": "eza",
+      "section": "cli-and-terminal",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/eza-community/eza",
+      "description": "Modern ls replacement with Git status, icons, tree views, and hyperlink support for clearer directory listings.",
+      "tags": [
+        "ls",
+        "files",
+        "git",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "jq-json",
+      "name": "jq",
+      "section": "cli-and-terminal",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/jqlang/jq",
+      "description": "Lightweight JSON processor for slicing, filtering, and transforming structured data in shell pipelines.",
+      "tags": [
+        "json",
+        "filter",
+        "pipelines",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "delta",
+      "name": "delta",
+      "section": "cli-and-terminal",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/dandavison/delta",
+      "description": "Syntax-highlighting pager for git and diff output with side-by-side views, word diffs, and themes tuned for code review.",
+      "tags": [
+        "diff",
+        "git",
+        "pager",
+        "syntax"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "zoxide",
+      "name": "zoxide",
+      "section": "cli-and-terminal",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/ajeetdsouza/zoxide",
+      "description": "Smarter cd that learns frequently used directories and jumps to them with fuzzy matching across shells.",
+      "tags": [
+        "navigation",
+        "cd",
+        "fuzzy",
+        "shell"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "neovim",
+      "name": "Neovim",
+      "section": "editors-ides",
+      "ecosystem": "polyglot",
+      "category": "runtime",
+      "url": "https://github.com/neovim/neovim",
+      "description": "Extensible Vim-based editor with a modern Lua plugin API, built-in LSP client, and first-class terminal integration.",
+      "tags": [
+        "editor",
+        "lsp",
+        "lua",
+        "terminal"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "section": "editors-ides",
+      "ecosystem": "rust",
+      "category": "runtime",
+      "url": "https://github.com/zed-industries/zed",
+      "description": "High-performance collaborative code editor with GPU rendering, built-in collaboration, and a language-aware editing core.",
+      "tags": [
+        "editor",
+        "gpu",
+        "collaboration",
+        "ide"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "helix",
+      "name": "Helix",
+      "section": "editors-ides",
+      "ecosystem": "rust",
+      "category": "runtime",
+      "url": "https://github.com/helix-editor/helix",
+      "description": "Modal terminal editor with multiple selections, tree-sitter highlighting, and built-in LSP support without plugins.",
+      "tags": [
+        "editor",
+        "modal",
+        "tree-sitter",
+        "lsp"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "section": "editors-ides",
+      "ecosystem": "javascript",
+      "category": "runtime",
+      "url": "https://github.com/microsoft/vscode",
+      "description": "Extensible desktop code editor with an integrated terminal, debugger, and marketplace-driven language tooling.",
+      "tags": [
+        "editor",
+        "ide",
+        "extensions",
+        "debugger"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "rust-analyzer",
+      "name": "rust-analyzer",
+      "section": "editors-ides",
+      "ecosystem": "rust",
+      "category": "tool",
+      "url": "https://github.com/rust-lang/rust-analyzer",
+      "description": "Official Rust language server that powers IDE features such as completions, renames, and on-the-fly diagnostics.",
+      "tags": [
+        "lsp",
+        "rust",
+        "ide",
+        "completions"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "tree-sitter",
+      "name": "Tree-sitter",
+      "section": "editors-ides",
+      "ecosystem": "polyglot",
+      "category": "library",
+      "url": "https://github.com/tree-sitter/tree-sitter",
+      "description": "Incremental parsing library used by editors for precise syntax highlighting, structural editing, and code queries.",
+      "tags": [
+        "parser",
+        "syntax",
+        "editors",
+        "incremental"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "pyright",
+      "name": "Pyright",
+      "section": "editors-ides",
+      "ecosystem": "python",
+      "category": "tool",
+      "url": "https://github.com/microsoft/pyright",
+      "description": "Fast static type checker for Python that also acts as a language server for completions and diagnostics in editors.",
+      "tags": [
+        "lsp",
+        "python",
+        "types",
+        "checker"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "clangd",
+      "name": "clangd",
+      "section": "editors-ides",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/clangd/clangd",
+      "description": "Clang-based C/C++ language server providing completions, cross-references, and refactorings through the LSP protocol.",
+      "tags": [
+        "lsp",
+        "cpp",
+        "clang",
+        "ide"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "lua-language-server",
+      "name": "Lua Language Server",
+      "section": "editors-ides",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/LuaLS/lua-language-server",
+      "description": "Feature-rich Lua language server with type annotations, diagnostics, and editor integrations for Lua codebases.",
+      "tags": [
+        "lsp",
+        "lua",
+        "types",
+        "diagnostics"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "lapce",
+      "name": "Lapce",
+      "section": "editors-ides",
+      "ecosystem": "rust",
+      "category": "runtime",
+      "url": "https://github.com/lapce/lapce",
+      "description": "Rust-powered code editor with a modal editing mode, remote development support, and a plugin system built on Wasm.",
+      "tags": [
+        "editor",
+        "wasm",
+        "plugins",
+        "modal"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "bazel",
+      "name": "Bazel",
+      "section": "build-systems",
+      "ecosystem": "polyglot",
+      "category": "engine",
+      "url": "https://github.com/bazelbuild/bazel",
+      "description": "Hermetic, multi-language build system with fine-grained caching and remote execution for large monorepos and reproducible CI builds.",
+      "tags": [
+        "build",
+        "monorepo",
+        "caching",
+        "hermetic"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "just",
+      "name": "just",
+      "section": "build-systems",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/casey/just",
+      "description": "Command runner that stores project recipes in a justfile, with clearer syntax than Make and strong defaults for everyday developer tasks.",
+      "tags": [
+        "task-runner",
+        "justfile",
+        "cli",
+        "recipes"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "nx-monorepo",
+      "name": "Nx",
+      "section": "build-systems",
       "ecosystem": "javascript",
       "category": "framework",
-      "url": "https://github.com/microsoft/playwright",
-      "description": "Browser automation and end-to-end test framework that drives Chromium, Firefox, and WebKit through one API with tracing and codegen.",
-      "tags": ["e2e", "browser", "automation", "testing"],
+      "url": "https://github.com/nrwl/nx",
+      "description": "Monorepo toolkit that graphs project dependencies, caches task outputs, and distributes affected builds and tests across CI workers.",
+      "tags": [
+        "monorepo",
+        "build",
+        "caching",
+        "typescript"
+      ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
       "status": "active"
     },
     {
-      "id": "k6-load",
-      "name": "k6",
-      "section": "testing",
+      "id": "turborepo",
+      "name": "Turborepo",
+      "section": "build-systems",
+      "ecosystem": "javascript",
+      "category": "engine",
+      "url": "https://github.com/vercel/turborepo",
+      "description": "High-performance build system for JavaScript and TypeScript monorepos with remote caching and task pipelines.",
+      "tags": [
+        "monorepo",
+        "caching",
+        "javascript",
+        "pipelines"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "pants",
+      "name": "Pants",
+      "section": "build-systems",
+      "ecosystem": "polyglot",
+      "category": "engine",
+      "url": "https://github.com/pantsbuild/pants",
+      "description": "Fast, scalable build system for monorepos that auto-infers dependencies and supports Python, Go, Java, and more.",
+      "tags": [
+        "monorepo",
+        "build",
+        "python",
+        "caching"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "buck2",
+      "name": "Buck2",
+      "section": "build-systems",
+      "ecosystem": "rust",
+      "category": "engine",
+      "url": "https://github.com/facebook/buck2",
+      "description": "Next-generation hermetic build system from Meta with a Starlark dialect, remote execution, and strong incrementality.",
+      "tags": [
+        "build",
+        "hermetic",
+        "starlark",
+        "monorepo"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "earthly",
+      "name": "Earthly",
+      "section": "build-systems",
+      "ecosystem": "polyglot",
+      "category": "engine",
+      "url": "https://github.com/earthly/earthly",
+      "description": "Container-native build tooling that repeats CI builds locally with Dockerfile-like Earthfiles and shared caching.",
+      "tags": [
+        "build",
+        "containers",
+        "ci",
+        "caching"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "task",
+      "name": "Task",
+      "section": "build-systems",
       "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/go-task/task",
+      "description": "Task runner and Makefile alternative that defines project commands in YAML with dependencies and variables.",
+      "tags": [
+        "task-runner",
+        "yaml",
+        "cli",
+        "make"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "mage",
+      "name": "Mage",
+      "section": "build-systems",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/magefile/mage",
+      "description": "Make/rake-like build tool using Go instead of a DSL, so build targets are ordinary compiled Go functions.",
+      "tags": [
+        "task-runner",
+        "golang",
+        "build",
+        "magefile"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "mold",
+      "name": "mold",
+      "section": "build-systems",
+      "ecosystem": "polyglot",
       "category": "tool",
-      "url": "https://github.com/grafana/k6",
-      "description": "Load and performance testing tool that authors scenarios in JavaScript, runs them locally or at scale, and exports metrics for Grafana.",
-      "tags": ["load-testing", "performance", "javascript", "metrics"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "ruff",
-      "name": "Ruff",
-      "section": "linters-and-formatters",
-      "ecosystem": "python",
-      "category": "cli",
-      "url": "https://github.com/astral-sh/ruff",
-      "description": "Rust-powered Python linter and formatter that replaces large Flake8/isort/Black stacks with one fast binary and shared configuration.",
-      "tags": ["python", "lint", "format", "rust"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "biome",
-      "name": "Biome",
-      "section": "linters-and-formatters",
-      "ecosystem": "javascript",
-      "category": "tool",
-      "url": "https://github.com/biomejs/biome",
-      "description": "Web toolchain that formats and lints JavaScript, TypeScript, JSON, and CSS from one Rust CLI with first-class editor LSP support.",
-      "tags": ["javascript", "typescript", "lint", "format"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "astral-uv",
-      "name": "uv",
-      "section": "package-managers",
-      "ecosystem": "python",
-      "category": "cli",
-      "url": "https://github.com/astral-sh/uv",
-      "description": "High-speed Python package and project manager that resolves lockfiles, installs tools, and manages virtual environments from one binary.",
-      "tags": ["python", "packaging", "lockfile", "venv"],
-      "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "id": "pnpm",
-      "name": "pnpm",
-      "section": "package-managers",
-      "ecosystem": "javascript",
-      "category": "cli",
-      "url": "https://github.com/pnpm/pnpm",
-      "description": "Node.js package manager that stores packages once in a content-addressable store and hard-links them into projects for fast installs.",
-      "tags": ["nodejs", "packaging", "monorepo", "store"],
+      "url": "https://github.com/rui314/mold",
+      "description": "Drop-in replacement for existing Unix linkers that links large C/C++ and Rust binaries in a fraction of the time.",
+      "tags": [
+        "linker",
+        "cpp",
+        "rust",
+        "performance"
+      ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
       "status": "active"
@@ -270,7 +640,12 @@
       "category": "cli",
       "url": "https://github.com/jesseduffield/lazygit",
       "description": "Terminal UI for Git that stages hunks, rebases interactively, and manages branches without leaving a keyboard-driven interface.",
-      "tags": ["git", "tui", "rebase", "staging"],
+      "tags": [
+        "git",
+        "tui",
+        "rebase",
+        "staging"
+      ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
       "status": "active"
@@ -283,7 +658,552 @@
       "category": "cli",
       "url": "https://github.com/cli/cli",
       "description": "Official gh command that creates pull requests, reviews diffs, manages issues, and drives GitHub workflows from the same shell as git.",
-      "tags": ["github", "pull-requests", "issues", "cli"],
+      "tags": [
+        "github",
+        "pull-requests",
+        "issues",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "jujutsu",
+      "name": "Jujutsu",
+      "section": "git-and-code-review",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/jj-vcs/jj",
+      "description": "Git-compatible version control system with a first-class undo model, automatic staging, and conflict-friendly workflows.",
+      "tags": [
+        "vcs",
+        "git-compatible",
+        "undo",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "gitui",
+      "name": "GitUI",
+      "section": "git-and-code-review",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/gitui-org/gitui",
+      "description": "Blazing-fast terminal UI for Git written in Rust, focused on keyboard-driven staging, commits, and branch browsing.",
+      "tags": [
+        "git",
+        "tui",
+        "rust",
+        "staging"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "pre-commit",
+      "name": "pre-commit",
+      "section": "git-and-code-review",
+      "ecosystem": "python",
+      "category": "framework",
+      "url": "https://github.com/pre-commit/pre-commit",
+      "description": "Framework for managing multi-language Git hooks that run formatters, linters, and checks before every commit.",
+      "tags": [
+        "git-hooks",
+        "lint",
+        "python",
+        "automation"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "lefthook",
+      "name": "Lefthook",
+      "section": "git-and-code-review",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/evilmartians/lefthook",
+      "description": "Fast Git hooks manager with YAML configuration, parallel runners, and first-class support for monorepo workflows.",
+      "tags": [
+        "git-hooks",
+        "yaml",
+        "monorepo",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "difftastic",
+      "name": "Difftastic",
+      "section": "git-and-code-review",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/Wilfred/difftastic",
+      "description": "Structural diff tool that compares syntax trees so renames and reformats stay readable compared to line-based diffs.",
+      "tags": [
+        "diff",
+        "syntax",
+        "git",
+        "review"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "git-town",
+      "name": "Git Town",
+      "section": "git-and-code-review",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/git-town/git-town",
+      "description": "Git workflow automation that keeps feature branches synced, ships stacked changes, and cleans up merged branches.",
+      "tags": [
+        "git",
+        "workflow",
+        "branches",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "reviewdog",
+      "name": "reviewdog",
+      "section": "git-and-code-review",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/reviewdog/reviewdog",
+      "description": "Automated code review runner that posts linter and static-analysis findings as forge comments on pull requests.",
+      "tags": [
+        "code-review",
+        "lint",
+        "ci",
+        "comments"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "gh-dash",
+      "name": "gh-dash",
+      "section": "git-and-code-review",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/dlvhdr/gh-dash",
+      "description": "Terminal dashboard for GitHub pull requests and issues with configurable sections, filters, and keyboard actions.",
+      "tags": [
+        "github",
+        "tui",
+        "pull-requests",
+        "dashboard"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "section": "testing",
+      "ecosystem": "javascript",
+      "category": "framework",
+      "url": "https://github.com/microsoft/playwright",
+      "description": "Browser automation and end-to-end test framework that drives Chromium, Firefox, and WebKit through one API with tracing and codegen.",
+      "tags": [
+        "e2e",
+        "browser",
+        "automation",
+        "testing"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "k6-load",
+      "name": "k6",
+      "section": "testing",
+      "ecosystem": "go",
+      "category": "tool",
+      "url": "https://github.com/grafana/k6",
+      "description": "Load and performance testing tool that authors scenarios in JavaScript, runs them locally or at scale, and exports metrics for Grafana.",
+      "tags": [
+        "load-testing",
+        "performance",
+        "javascript",
+        "metrics"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "vitest",
+      "name": "Vitest",
+      "section": "testing",
+      "ecosystem": "javascript",
+      "category": "framework",
+      "url": "https://github.com/vitest-dev/vitest",
+      "description": "Vite-native unit test framework with Jest-compatible APIs, instant watch mode, and first-class TypeScript support.",
+      "tags": [
+        "unit",
+        "vite",
+        "typescript",
+        "testing"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "jest",
+      "name": "Jest",
+      "section": "testing",
+      "ecosystem": "javascript",
+      "category": "framework",
+      "url": "https://github.com/jestjs/jest",
+      "description": "Zero-config JavaScript testing framework with snapshots, mocking, and a built-in assertion library for Node and browsers.",
+      "tags": [
+        "unit",
+        "javascript",
+        "snapshots",
+        "testing"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "pytest",
+      "name": "pytest",
+      "section": "testing",
+      "ecosystem": "python",
+      "category": "framework",
+      "url": "https://github.com/pytest-dev/pytest",
+      "description": "Pythonic test runner with fixtures, parametrization, and a large plugin ecosystem for unit through integration suites.",
+      "tags": [
+        "python",
+        "fixtures",
+        "unit",
+        "testing"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "cypress",
+      "name": "Cypress",
+      "section": "testing",
+      "ecosystem": "javascript",
+      "category": "framework",
+      "url": "https://github.com/cypress-io/cypress",
+      "description": "Browser-based end-to-end testing tool with time-travel debugging, automatic waiting, and a focused developer experience.",
+      "tags": [
+        "e2e",
+        "browser",
+        "javascript",
+        "testing"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "aflplusplus",
+      "name": "AFL++",
+      "section": "testing",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/AFLplusplus/AFLplusplus",
+      "description": "Community-driven fuzzing suite that mutates inputs aggressively to find crashes and memory-safety bugs in native code.",
+      "tags": [
+        "fuzzing",
+        "security",
+        "native",
+        "testing"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "locust",
+      "name": "Locust",
+      "section": "testing",
+      "ecosystem": "python",
+      "category": "tool",
+      "url": "https://github.com/locustio/locust",
+      "description": "Distributed load-testing framework that defines user behavior in Python and scales worker processes across machines.",
+      "tags": [
+        "load-testing",
+        "python",
+        "distributed",
+        "performance"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "criterion-rs",
+      "name": "Criterion.rs",
+      "section": "testing",
+      "ecosystem": "rust",
+      "category": "library",
+      "url": "https://github.com/bheisler/criterion.rs",
+      "description": "Statistics-driven Rust benchmarking library that detects performance regressions with reliable measurement harnesses.",
+      "tags": [
+        "benchmark",
+        "rust",
+        "performance",
+        "library"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "testcontainers-java",
+      "name": "Testcontainers",
+      "section": "testing",
+      "ecosystem": "polyglot",
+      "category": "library",
+      "url": "https://github.com/testcontainers/testcontainers-java",
+      "description": "Library that spins up real Docker dependencies for integration tests and tears them down when the suite finishes.",
+      "tags": [
+        "integration",
+        "docker",
+        "testing",
+        "java"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "hypothesis-py",
+      "name": "Hypothesis",
+      "section": "testing",
+      "ecosystem": "python",
+      "category": "library",
+      "url": "https://github.com/HypothesisWorks/hypothesis",
+      "description": "Property-based testing library for Python that generates shrinking examples to expose edge-case bugs automatically.",
+      "tags": [
+        "property-based",
+        "python",
+        "fuzzing",
+        "testing"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "ruff",
+      "name": "Ruff",
+      "section": "linters-and-formatters",
+      "ecosystem": "python",
+      "category": "cli",
+      "url": "https://github.com/astral-sh/ruff",
+      "description": "Rust-powered Python linter and formatter that replaces large Flake8/isort/Black stacks with one fast binary and shared configuration.",
+      "tags": [
+        "python",
+        "lint",
+        "format",
+        "rust"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "biome",
+      "name": "Biome",
+      "section": "linters-and-formatters",
+      "ecosystem": "javascript",
+      "category": "tool",
+      "url": "https://github.com/biomejs/biome",
+      "description": "Web toolchain that formats and lints JavaScript, TypeScript, JSON, and CSS from one Rust CLI with first-class editor LSP support.",
+      "tags": [
+        "javascript",
+        "typescript",
+        "lint",
+        "format"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "eslint",
+      "name": "ESLint",
+      "section": "linters-and-formatters",
+      "ecosystem": "javascript",
+      "category": "cli",
+      "url": "https://github.com/eslint/eslint",
+      "description": "Pluggable JavaScript and TypeScript linter with a huge rule and plugin ecosystem for enforcing project style and correctness.",
+      "tags": [
+        "javascript",
+        "lint",
+        "typescript",
+        "plugins"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "prettier",
+      "name": "Prettier",
+      "section": "linters-and-formatters",
+      "ecosystem": "javascript",
+      "category": "cli",
+      "url": "https://github.com/prettier/prettier",
+      "description": "Opinionated code formatter that rewrites supported languages to a consistent style so reviews focus on behavior, not whitespace.",
+      "tags": [
+        "format",
+        "javascript",
+        "style",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "golangci-lint",
+      "name": "golangci-lint",
+      "section": "linters-and-formatters",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/golangci/golangci-lint",
+      "description": "Meta-linter for Go that runs dozens of analyzers in parallel behind one configuration and CI-friendly report format.",
+      "tags": [
+        "golang",
+        "lint",
+        "static-analysis",
+        "ci"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "oxc",
+      "name": "Oxc",
+      "section": "linters-and-formatters",
+      "ecosystem": "javascript",
+      "category": "tool",
+      "url": "https://github.com/oxc-project/oxc",
+      "description": "Collection of high-performance JavaScript tools including a parser, linter, and formatter written in Rust.",
+      "tags": [
+        "javascript",
+        "lint",
+        "parser",
+        "rust"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "mypy",
+      "name": "mypy",
+      "section": "linters-and-formatters",
+      "ecosystem": "python",
+      "category": "cli",
+      "url": "https://github.com/python/mypy",
+      "description": "Optional static type checker for Python that catches type errors before runtime using gradual typing annotations.",
+      "tags": [
+        "python",
+        "types",
+        "static-analysis",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "shellcheck",
+      "name": "ShellCheck",
+      "section": "linters-and-formatters",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/koalaman/shellcheck",
+      "description": "Static analysis tool for shell scripts that flags common bash and sh pitfalls with actionable suggestions.",
+      "tags": [
+        "shell",
+        "lint",
+        "bash",
+        "static-analysis"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "hadolint",
+      "name": "Hadolint",
+      "section": "linters-and-formatters",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/hadolint/hadolint",
+      "description": "Dockerfile linter that checks best practices and shell issues inside RUN instructions before images are built.",
+      "tags": [
+        "docker",
+        "lint",
+        "containers",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "tflint",
+      "name": "TFLint",
+      "section": "linters-and-formatters",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/terraform-linters/tflint",
+      "description": "Terraform linter focused on possible errors, deprecated syntax, and provider-specific best practices.",
+      "tags": [
+        "terraform",
+        "lint",
+        "iac",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "semgrep",
+      "name": "Semgrep",
+      "section": "linters-and-formatters",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/semgrep/semgrep",
+      "description": "Lightweight static analysis engine that finds bugs and security issues with pattern rules that look like source code.",
+      "tags": [
+        "sast",
+        "security",
+        "static-analysis",
+        "polyglot"
+      ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
       "status": "active"
@@ -296,7 +1216,858 @@
       "category": "runtime",
       "url": "https://github.com/open-telemetry/opentelemetry-collector",
       "description": "Vendor-neutral agent that receives, processes, and exports traces, metrics, and logs through a pluggable receiver-processor-exporter pipeline.",
-      "tags": ["otel", "telemetry", "tracing", "metrics"],
+      "tags": [
+        "otel",
+        "telemetry",
+        "tracing",
+        "metrics"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "pyroscope",
+      "name": "Pyroscope",
+      "section": "profiling-debugging",
+      "ecosystem": "go",
+      "category": "platform",
+      "url": "https://github.com/grafana/pyroscope",
+      "description": "Continuous profiling platform that stores CPU and memory profiles over time so you can compare hotspots across deployments.",
+      "tags": [
+        "profiling",
+        "continuous",
+        "cpu",
+        "observability"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "async-profiler",
+      "name": "async-profiler",
+      "section": "profiling-debugging",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/async-profiler/async-profiler",
+      "description": "Low-overhead sampling profiler for Java and native code that produces flame graphs without stopping the JVM.",
+      "tags": [
+        "profiling",
+        "java",
+        "flamegraph",
+        "sampling"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "bcc",
+      "name": "BCC",
+      "section": "profiling-debugging",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/iovisor/bcc",
+      "description": "Toolkit and library collection for writing eBPF programs that trace and profile Linux systems with high performance.",
+      "tags": [
+        "ebpf",
+        "tracing",
+        "linux",
+        "profiling"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "tetragon",
+      "name": "Tetragon",
+      "section": "profiling-debugging",
+      "ecosystem": "cloud-native",
+      "category": "runtime",
+      "url": "https://github.com/cilium/tetragon",
+      "description": "eBPF-based security observability and runtime enforcement tool that traces process, network, and file activity in Kubernetes.",
+      "tags": [
+        "ebpf",
+        "security",
+        "kubernetes",
+        "observability"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "jaeger",
+      "name": "Jaeger",
+      "section": "profiling-debugging",
+      "ecosystem": "cloud-native",
+      "category": "platform",
+      "url": "https://github.com/jaegertracing/jaeger",
+      "description": "Distributed tracing platform for monitoring microservices request flows with sampling, storage backends, and a UI.",
+      "tags": [
+        "tracing",
+        "microservices",
+        "otel",
+        "observability"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "loki",
+      "name": "Loki",
+      "section": "profiling-debugging",
+      "ecosystem": "go",
+      "category": "platform",
+      "url": "https://github.com/grafana/loki",
+      "description": "Horizontally scalable log aggregation system inspired by Prometheus that indexes labels rather than full-text log content.",
+      "tags": [
+        "logs",
+        "aggregation",
+        "grafana",
+        "observability"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "vector",
+      "name": "Vector",
+      "section": "profiling-debugging",
+      "ecosystem": "rust",
+      "category": "runtime",
+      "url": "https://github.com/vectordotdev/vector",
+      "description": "High-performance observability data pipeline that collects, transforms, and routes logs, metrics, and traces.",
+      "tags": [
+        "pipeline",
+        "logs",
+        "metrics",
+        "observability"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "delve",
+      "name": "Delve",
+      "section": "profiling-debugging",
+      "ecosystem": "go",
+      "category": "tool",
+      "url": "https://github.com/go-delve/delve",
+      "description": "Debugger for the Go programming language with breakpoints, goroutine inspection, and editor/DAP integrations.",
+      "tags": [
+        "debugger",
+        "golang",
+        "dap",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "section": "profiling-debugging",
+      "ecosystem": "go",
+      "category": "platform",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "Pull-based metrics monitoring system with a powerful query language, alerting rules, and a wide exporter ecosystem.",
+      "tags": [
+        "metrics",
+        "monitoring",
+        "alerting",
+        "observability"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "section": "containers-and-iac",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/hashicorp/terraform",
+      "description": "Declarative infrastructure-as-code CLI that plans and applies provider-backed resources with a reviewable state model across clouds.",
+      "tags": [
+        "iac",
+        "infrastructure",
+        "providers",
+        "state"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "pulumi",
+      "name": "Pulumi",
+      "section": "containers-and-iac",
+      "ecosystem": "polyglot",
+      "category": "framework",
+      "url": "https://github.com/pulumi/pulumi",
+      "description": "Infrastructure-as-code platform that defines cloud resources in real languages such as TypeScript, Python, Go, and C# instead of a DSL.",
+      "tags": [
+        "iac",
+        "cloud",
+        "sdk",
+        "typescript"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "podman",
+      "name": "Podman",
+      "section": "containers-and-iac",
+      "ecosystem": "polyglot",
+      "category": "runtime",
+      "url": "https://github.com/containers/podman",
+      "description": "Daemonless OCI container and pod manager with Docker-compatible commands, rootless mode, and Kubernetes YAML generation.",
+      "tags": [
+        "containers",
+        "oci",
+        "rootless",
+        "pods"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "mise",
+      "name": "mise",
+      "section": "containers-and-iac",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/jdx/mise",
+      "description": "Polyglot runtime and tool version manager that also loads project env files and runs tasks, replacing scattered asdf plugins and shell hooks.",
+      "tags": [
+        "versions",
+        "runtime",
+        "env",
+        "tasks"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "direnv",
+      "name": "direnv",
+      "section": "containers-and-iac",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/direnv/direnv",
+      "description": "Shell extension that loads and unloads environment variables from authorized .envrc files as you enter and leave project directories.",
+      "tags": [
+        "env",
+        "shell",
+        "dotenv",
+        "per-project"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "buildah",
+      "name": "Buildah",
+      "section": "containers-and-iac",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/containers/buildah",
+      "description": "Tool that builds OCI container images without requiring a full container runtime daemon, useful for rootless and CI builds.",
+      "tags": [
+        "containers",
+        "oci",
+        "images",
+        "build"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "crane",
+      "name": "crane",
+      "section": "containers-and-iac",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/google/go-containerregistry",
+      "description": "Collection of Go libraries and the crane CLI for inspecting, copying, and mutating container images and registries.",
+      "tags": [
+        "containers",
+        "registry",
+        "images",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "tilt",
+      "name": "Tilt",
+      "section": "containers-and-iac",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/tilt-dev/tilt",
+      "description": "Local Kubernetes development environment that watches file changes, rebuilds images, and updates services in a tight loop.",
+      "tags": [
+        "kubernetes",
+        "local-dev",
+        "hot-reload",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "section": "containers-and-iac",
+      "ecosystem": "polyglot",
+      "category": "engine",
+      "url": "https://github.com/NixOS/nix",
+      "description": "Purely functional package manager that builds reproducible environments from declarative expressions across machines.",
+      "tags": [
+        "reproducible",
+        "packages",
+        "environments",
+        "declarative"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "devbox",
+      "name": "Devbox",
+      "section": "containers-and-iac",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/jetify-com/devbox",
+      "description": "Nix-powered developer environment manager that creates isolated project shells from a simple JSON configuration.",
+      "tags": [
+        "nix",
+        "local-dev",
+        "environments",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "devenv",
+      "name": "devenv",
+      "section": "containers-and-iac",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/cachix/devenv",
+      "description": "Fast, declarative developer environments built on Nix with services, languages, and processes defined in one file.",
+      "tags": [
+        "nix",
+        "local-dev",
+        "services",
+        "declarative"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "devcontainers",
+      "name": "Dev Containers CLI",
+      "section": "containers-and-iac",
+      "ecosystem": "javascript",
+      "category": "cli",
+      "url": "https://github.com/devcontainers/cli",
+      "description": "Reference CLI for opening and managing development containers defined by the Dev Container Specification.",
+      "tags": [
+        "devcontainers",
+        "docker",
+        "local-dev",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "firecracker",
+      "name": "Firecracker",
+      "section": "containers-and-iac",
+      "ecosystem": "rust",
+      "category": "runtime",
+      "url": "https://github.com/firecracker-microvm/firecracker",
+      "description": "Secure microVM monitor designed for multi-tenant serverless and container workloads with fast startup and strong isolation.",
+      "tags": [
+        "microvm",
+        "sandbox",
+        "virtualization",
+        "security"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "kind",
+      "name": "kind",
+      "section": "containers-and-iac",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/kubernetes-sigs/kind",
+      "description": "Runs local Kubernetes clusters inside Docker containers for testing and developing cloud-native workloads on a laptop.",
+      "tags": [
+        "kubernetes",
+        "local",
+        "docker",
+        "clusters"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "opentofu",
+      "name": "OpenTofu",
+      "section": "containers-and-iac",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/opentofu/opentofu",
+      "description": "Community-driven open-source fork of Terraform that keeps the familiar HCL workflow under an open governance model.",
+      "tags": [
+        "iac",
+        "terraform",
+        "opentofu",
+        "infrastructure"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "helm",
+      "name": "Helm",
+      "section": "containers-and-iac",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/helm/helm",
+      "description": "Package manager for Kubernetes that templates, versions, and releases application charts across clusters.",
+      "tags": [
+        "kubernetes",
+        "charts",
+        "packaging",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "dagger",
+      "name": "Dagger",
+      "section": "cicd",
+      "ecosystem": "polyglot",
+      "category": "platform",
+      "url": "https://github.com/dagger/dagger",
+      "description": "Programmable delivery engine with multi-language SDKs that builds, tests, and ships code identically on a laptop, in CI, or in the cloud.",
+      "tags": [
+        "cicd",
+        "pipelines",
+        "containers",
+        "sdk"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "act",
+      "name": "Act",
+      "section": "cicd",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/nektos/act",
+      "description": "Runs GitHub Actions workflows in local Docker containers so you can debug jobs and composite actions before pushing to the forge.",
+      "tags": [
+        "github-actions",
+        "local",
+        "docker",
+        "cicd"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "woodpecker",
+      "name": "Woodpecker CI",
+      "section": "cicd",
+      "ecosystem": "go",
+      "category": "engine",
+      "url": "https://github.com/woodpecker-ci/woodpecker",
+      "description": "Self-hostable CI/CD engine that runs pipeline steps in containers and plugs into GitHub, GitLab, Gitea, and Forgejo with a small agent model.",
+      "tags": [
+        "cicd",
+        "self-hosted",
+        "pipelines",
+        "containers"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "goreleaser",
+      "name": "GoReleaser",
+      "section": "cicd",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/goreleaser/goreleaser",
+      "description": "Release automation tool that builds, packages, and publishes Go (and other) binaries to GitHub, Docker registries, and package managers.",
+      "tags": [
+        "release",
+        "golang",
+        "packaging",
+        "automation"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "semantic-release",
+      "name": "semantic-release",
+      "section": "cicd",
+      "ecosystem": "javascript",
+      "category": "cli",
+      "url": "https://github.com/semantic-release/semantic-release",
+      "description": "Fully automated version management and package publishing driven by conventional commit messages.",
+      "tags": [
+        "release",
+        "semver",
+        "changelog",
+        "automation"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "changesets",
+      "name": "Changesets",
+      "section": "cicd",
+      "ecosystem": "javascript",
+      "category": "cli",
+      "url": "https://github.com/changesets/changesets",
+      "description": "Versioning and changelog toolkit for multi-package JavaScript repositories that collects intentional change notes before release.",
+      "tags": [
+        "monorepo",
+        "changelog",
+        "versioning",
+        "javascript"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "flux2",
+      "name": "Flux",
+      "section": "cicd",
+      "ecosystem": "go",
+      "category": "engine",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "GitOps toolkit that continuously reconciles Kubernetes clusters from Git repositories and OCI artifacts.",
+      "tags": [
+        "gitops",
+        "kubernetes",
+        "cd",
+        "reconcile"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "argo-cd",
+      "name": "Argo CD",
+      "section": "cicd",
+      "ecosystem": "go",
+      "category": "platform",
+      "url": "https://github.com/argoproj/argo-cd",
+      "description": "Declarative continuous delivery tool for Kubernetes that syncs applications from Git and visualizes drift in a UI.",
+      "tags": [
+        "gitops",
+        "kubernetes",
+        "cd",
+        "ui"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "ko-build",
+      "name": "ko",
+      "section": "cicd",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/ko-build/ko",
+      "description": "Build and deploy Go applications to Kubernetes as container images without writing Dockerfiles.",
+      "tags": [
+        "golang",
+        "containers",
+        "kubernetes",
+        "build"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "oras",
+      "name": "ORAS",
+      "section": "cicd",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/oras-project/oras",
+      "description": "CLI and libraries for pushing and pulling OCI artifacts such as Helm charts, SBOMs, and signatures to registries.",
+      "tags": [
+        "oci",
+        "registry",
+        "artifacts",
+        "supply-chain"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "astral-uv",
+      "name": "uv",
+      "section": "package-managers",
+      "ecosystem": "python",
+      "category": "cli",
+      "url": "https://github.com/astral-sh/uv",
+      "description": "High-speed Python package and project manager that resolves lockfiles, installs tools, and manages virtual environments from one binary.",
+      "tags": [
+        "python",
+        "packaging",
+        "lockfile",
+        "venv"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "pnpm",
+      "name": "pnpm",
+      "section": "package-managers",
+      "ecosystem": "javascript",
+      "category": "cli",
+      "url": "https://github.com/pnpm/pnpm",
+      "description": "Node.js package manager that stores packages once in a content-addressable store and hard-links them into projects for fast installs.",
+      "tags": [
+        "nodejs",
+        "packaging",
+        "monorepo",
+        "store"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "bun",
+      "name": "Bun",
+      "section": "package-managers",
+      "ecosystem": "javascript",
+      "category": "runtime",
+      "url": "https://github.com/oven-sh/bun",
+      "description": "All-in-one JavaScript runtime and toolkit with a fast package manager, bundler, test runner, and Node-compatible APIs.",
+      "tags": [
+        "javascript",
+        "runtime",
+        "packaging",
+        "bundler"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "homebrew",
+      "name": "Homebrew",
+      "section": "package-managers",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/Homebrew/brew",
+      "description": "Package manager for macOS and Linux that installs developer tools and libraries through a formula-and-cask ecosystem.",
+      "tags": [
+        "packages",
+        "macos",
+        "linux",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "poetry",
+      "name": "Poetry",
+      "section": "package-managers",
+      "ecosystem": "python",
+      "category": "cli",
+      "url": "https://github.com/python-poetry/poetry",
+      "description": "Python dependency management and packaging tool that uses pyproject.toml for builds, lockfiles, and publishing.",
+      "tags": [
+        "python",
+        "packaging",
+        "lockfile",
+        "pyproject"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "asdf",
+      "name": "asdf",
+      "section": "package-managers",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/asdf-vm/asdf",
+      "description": "Extensible version manager that installs multiple language runtimes through a shared plugin interface and .tool-versions files.",
+      "tags": [
+        "versions",
+        "runtime",
+        "plugins",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "fnm",
+      "name": "fnm",
+      "section": "package-managers",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/Schniz/fnm",
+      "description": "Fast Node.js version manager written in Rust with cross-shell support and automatic version switching via .node-version.",
+      "tags": [
+        "nodejs",
+        "versions",
+        "rust",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "trivy",
+      "name": "Trivy",
+      "section": "package-managers",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "All-in-one security scanner for containers, filesystems, and Git repos covering vulnerabilities, misconfigurations, and secrets.",
+      "tags": [
+        "security",
+        "vulnerabilities",
+        "containers",
+        "sbom"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "syft",
+      "name": "Syft",
+      "section": "package-managers",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/anchore/syft",
+      "description": "CLI tool that generates Software Bill of Materials from container images and filesystems in SPDX and CycloneDX formats.",
+      "tags": [
+        "sbom",
+        "supply-chain",
+        "containers",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "grype",
+      "name": "Grype",
+      "section": "package-managers",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/anchore/grype",
+      "description": "Vulnerability scanner for container images and filesystems that consumes SBOMs and reports matching CVEs.",
+      "tags": [
+        "vulnerabilities",
+        "sbom",
+        "containers",
+        "security"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "cosign",
+      "name": "Cosign",
+      "section": "package-managers",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/sigstore/cosign",
+      "description": "Sigstore tool for signing, verifying, and storing container image and artifact signatures with keyless OIDC flows.",
+      "tags": [
+        "signing",
+        "supply-chain",
+        "oci",
+        "sigstore"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "gitleaks",
+      "name": "Gitleaks",
+      "section": "package-managers",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "description": "Fast secret scanner for Git repositories, directories, and stdin that detects API keys and credentials before they ship.",
+      "tags": [
+        "secrets",
+        "security",
+        "git",
+        "scanner"
+      ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
       "status": "active"
@@ -304,12 +2075,17 @@
     {
       "id": "atlas",
       "name": "Atlas",
-      "section": "database-tooling",
+      "section": "databases-apis-network",
       "ecosystem": "go",
       "category": "cli",
       "url": "https://github.com/ariga/atlas",
       "description": "Database schema-as-code tool that plans declarative or versioned migrations from HCL, SQL, or ORM schemas and applies them safely.",
-      "tags": ["migrations", "schema", "sql", "devops"],
+      "tags": [
+        "migrations",
+        "schema",
+        "sql",
+        "devops"
+      ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
       "status": "active"
@@ -317,12 +2093,395 @@
     {
       "id": "golang-migrate",
       "name": "golang-migrate",
-      "section": "database-tooling",
+      "section": "databases-apis-network",
       "ecosystem": "go",
       "category": "library",
       "url": "https://github.com/golang-migrate/migrate",
       "description": "Database migration runner available as a CLI and Go library, with drivers for common SQL and NoSQL stores and ordered up/down scripts.",
-      "tags": ["migrations", "sql", "cli", "golang"],
+      "tags": [
+        "migrations",
+        "sql",
+        "cli",
+        "golang"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "curl",
+      "name": "curl",
+      "section": "databases-apis-network",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/curl/curl",
+      "description": "Ubiquitous command-line tool for transferring data with URLs, supporting HTTP, HTTPS, and dozens of other protocols.",
+      "tags": [
+        "http",
+        "cli",
+        "networking",
+        "transfer"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "grpcurl",
+      "name": "grpcurl",
+      "section": "databases-apis-network",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/fullstorydev/grpcurl",
+      "description": "curl-like command-line client for gRPC servers that can list services, describe methods, and invoke RPCs with JSON payloads.",
+      "tags": [
+        "grpc",
+        "http",
+        "cli",
+        "api"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "buf",
+      "name": "Buf",
+      "section": "databases-apis-network",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/bufbuild/buf",
+      "description": "Protobuf toolchain that lints, formats, breaking-change checks, and generates code for API schemas in monorepos.",
+      "tags": [
+        "protobuf",
+        "api",
+        "lint",
+        "codegen"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "bruno",
+      "name": "Bruno",
+      "section": "databases-apis-network",
+      "ecosystem": "javascript",
+      "category": "tool",
+      "url": "https://github.com/usebruno/bruno",
+      "description": "Git-friendly API client that stores collections as plain text on disk so teams can review and version HTTP requests.",
+      "tags": [
+        "api",
+        "http",
+        "collections",
+        "git"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "hoppscotch",
+      "name": "Hoppscotch",
+      "section": "databases-apis-network",
+      "ecosystem": "javascript",
+      "category": "tool",
+      "url": "https://github.com/hoppscotch/hoppscotch",
+      "description": "Open-source API development ecosystem for crafting REST, GraphQL, and WebSocket requests in the browser or desktop.",
+      "tags": [
+        "api",
+        "http",
+        "graphql",
+        "client"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "mitmproxy",
+      "name": "mitmproxy",
+      "section": "databases-apis-network",
+      "ecosystem": "python",
+      "category": "tool",
+      "url": "https://github.com/mitmproxy/mitmproxy",
+      "description": "Interactive TLS-capable intercepting proxy with a console UI, web interface, and Python scripting for HTTP debugging.",
+      "tags": [
+        "proxy",
+        "http",
+        "tls",
+        "debugging"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "cloudflared",
+      "name": "cloudflared",
+      "section": "databases-apis-network",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/cloudflare/cloudflared",
+      "description": "Cloudflare Tunnel client that exposes local services securely without opening inbound firewall ports.",
+      "tags": [
+        "tunnel",
+        "networking",
+        "cloudflare",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "pgcli",
+      "name": "pgcli",
+      "section": "databases-apis-network",
+      "ecosystem": "python",
+      "category": "cli",
+      "url": "https://github.com/dbcli/pgcli",
+      "description": "PostgreSQL command-line client with autocompletion, syntax highlighting, and smarter multi-line editing than psql alone.",
+      "tags": [
+        "postgresql",
+        "cli",
+        "sql",
+        "tui"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "sqlc",
+      "name": "sqlc",
+      "section": "databases-apis-network",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/sqlc-dev/sqlc",
+      "description": "Compiles SQL queries into type-safe Go (and other) code so application data access stays close to the database.",
+      "tags": [
+        "sql",
+        "codegen",
+        "golang",
+        "type-safe"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "goose",
+      "name": "goose",
+      "section": "databases-apis-network",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/pressly/goose",
+      "description": "Database migration tool that supports SQL and Go migration files with a simple CLI for up, down, and status commands.",
+      "tags": [
+        "migrations",
+        "sql",
+        "golang",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "wiremock",
+      "name": "WireMock",
+      "section": "databases-apis-network",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/wiremock/wiremock",
+      "description": "API mock server that stubs HTTP endpoints for tests and local development with flexible request matching and record/playback.",
+      "tags": [
+        "mock",
+        "http",
+        "testing",
+        "api"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "docusaurus",
+      "name": "Docusaurus",
+      "section": "docs-diagramming",
+      "ecosystem": "javascript",
+      "category": "framework",
+      "url": "https://github.com/facebook/docusaurus",
+      "description": "Static site generator optimized for documentation sites, with versioning, search, and React-based theming out of the box.",
+      "tags": [
+        "docs",
+        "static-site",
+        "react",
+        "versioning"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "mkdocs-material",
+      "name": "Material for MkDocs",
+      "section": "docs-diagramming",
+      "ecosystem": "python",
+      "category": "framework",
+      "url": "https://github.com/squidfunk/mkdocs-material",
+      "description": "Popular MkDocs theme that turns Markdown into polished documentation sites with navigation, search, and dark mode.",
+      "tags": [
+        "docs",
+        "mkdocs",
+        "markdown",
+        "theme"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "vitepress",
+      "name": "VitePress",
+      "section": "docs-diagramming",
+      "ecosystem": "javascript",
+      "category": "framework",
+      "url": "https://github.com/vuejs/vitepress",
+      "description": "Vite- and Vue-powered static site generator tailored for fast documentation sites with Markdown-centric authoring.",
+      "tags": [
+        "docs",
+        "vite",
+        "vue",
+        "markdown"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "mdbook",
+      "name": "mdBook",
+      "section": "docs-diagramming",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/rust-lang/mdBook",
+      "description": "Command-line tool that creates online books from Markdown, widely used for Rust project and language documentation.",
+      "tags": [
+        "docs",
+        "markdown",
+        "rust",
+        "books"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "mermaid",
+      "name": "Mermaid",
+      "section": "docs-diagramming",
+      "ecosystem": "javascript",
+      "category": "library",
+      "url": "https://github.com/mermaid-js/mermaid",
+      "description": "Diagramming and charting tool that renders flowcharts, sequence diagrams, and more from Markdown-friendly text definitions.",
+      "tags": [
+        "diagrams",
+        "markdown",
+        "flowchart",
+        "docs"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "d2-diagrams",
+      "name": "D2",
+      "section": "docs-diagramming",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/terrastruct/d2",
+      "description": "Modern diagram-as-code language and CLI that compiles declarative text into clean software architecture diagrams.",
+      "tags": [
+        "diagrams",
+        "as-code",
+        "architecture",
+        "cli"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "plantuml",
+      "name": "PlantUML",
+      "section": "docs-diagramming",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/plantuml/plantuml",
+      "description": "Text-based UML and diagram generator that embeds sequence, class, and activity diagrams into documentation pipelines.",
+      "tags": [
+        "uml",
+        "diagrams",
+        "as-code",
+        "docs"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "swagger-ui",
+      "name": "Swagger UI",
+      "section": "docs-diagramming",
+      "ecosystem": "javascript",
+      "category": "tool",
+      "url": "https://github.com/swagger-api/swagger-ui",
+      "description": "Interactive OpenAPI documentation browser that lets developers explore and try API operations from a generated UI.",
+      "tags": [
+        "openapi",
+        "api-docs",
+        "swagger",
+        "ui"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "section": "docs-diagramming",
+      "ecosystem": "javascript",
+      "category": "tool",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "description": "Virtual whiteboard for sketching diagrams with a hand-drawn feel, useful for architecture sessions and design notes.",
+      "tags": [
+        "diagrams",
+        "whiteboard",
+        "sketch",
+        "collaboration"
+      ],
+      "added_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "starlight",
+      "name": "Starlight",
+      "section": "docs-diagramming",
+      "ecosystem": "javascript",
+      "category": "framework",
+      "url": "https://github.com/withastro/starlight",
+      "description": "Documentation theme and toolkit for Astro that ships accessible navigation, i18n, and search for project docs sites.",
+      "tags": [
+        "docs",
+        "astro",
+        "theme",
+        "i18n"
+      ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
       "status": "active"

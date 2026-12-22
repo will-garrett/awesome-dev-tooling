@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate README.md and stack-map SVGs from data/catalog.json."""
+"""Generate README.md and stack-map SVGs for awesome-dev-tooling from data/catalog.json."""
 
 from __future__ import annotations
 

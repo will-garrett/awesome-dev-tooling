@@ -1,4 +1,4 @@
-"""Load, validate, and render the development-tooling catalog.
+"""Load, validate, and render the awesome-dev-tooling catalog.
 
 The catalog file is the source of truth. README.md and the stack-map SVGs
 are generated from it. Validation uses a JSON Schema subset implemented in
@@ -27,77 +27,82 @@ DOCS_DIR = ROOT / "docs"
 # Section id, heading, one-line blurb, and icon. Order here is the directory order.
 SECTIONS: list[tuple[str, str, str, str]] = [
     (
-        "cicd",
-        "CI/CD",
-        "Pipelines, programmable delivery engines, and local runners that build, test, and ship software.",
-        "🚀",
+        "cli-and-terminal",
+        "CLIs, Shells & Terminal Tools",
+        "Shells, terminal emulators, multiplexers, and everyday CLIs for search, files, diffs, and navigation.",
+        "⌨️",
+    ),
+    (
+        "editors-ides",
+        "Editors, IDEs & Language Servers",
+        "Editors, IDEs, language servers, and tree-sitter tooling for productive coding environments.",
+        "🧩",
     ),
     (
         "build-systems",
         "Build Systems & Task Runners",
-        "Compilers, monorepo orchestrators, and command runners that turn source into artifacts.",
+        "Monorepo build systems, polyglot cache engines, and task runners that turn source into artifacts.",
         "🧱",
     ),
     (
-        "containers-and-iac",
-        "Containers & IaC",
-        "Container engines and infrastructure-as-code tools for declaring and running environments.",
-        "📦",
-    ),
-    (
-        "local-dev-environments",
-        "Local Dev Environments",
-        "Runtime managers and shell helpers that keep project toolchains and env vars consistent.",
-        "🖥️",
-    ),
-    (
-        "cli-and-terminal",
-        "CLI & Terminal Tools",
-        "Everyday command-line utilities for search, navigation, and a productive shell.",
-        "⌨️",
+        "git-and-code-review",
+        "Git, VCS & Code Review",
+        "Modern VCS clients, Git TUIs/GUIs, stacked diffs, merge viewers, and hook managers.",
+        "🔀",
     ),
     (
         "testing",
         "Testing & Benchmarking",
-        "End-to-end, load, and automated test frameworks that prove behavior under load and change.",
+        "Unit, integration, and E2E runners plus fuzzing, load testing, and benchmarking suites.",
         "🧪",
     ),
     (
         "linters-and-formatters",
-        "Linters & Formatters",
-        "Static analysis and formatting toolchains that keep codebases consistent and reviewable.",
+        "Linters, Formatters & Static Analysis",
+        "Fast linters, formatters, type checkers, and SAST engines that keep code reviewable.",
         "✨",
     ),
     (
-        "package-managers",
-        "Package & Dependency Managers",
-        "Installers and lockfile tools that resolve, cache, and publish project dependencies.",
-        "📚",
-    ),
-    (
-        "git-and-code-review",
-        "Git & Code Review",
-        "Terminal UIs, forge CLIs, and review bots that streamline version control and pull requests.",
-        "🔀",
-    ),
-    (
         "profiling-debugging",
-        "Profiling, Debugging & Observability",
-        "Collectors and platforms for traces, metrics, logs, and continuous profiling in production.",
+        "Debugging, Profiling & Observability",
+        "Debuggers, eBPF/flamegraph profilers, OpenTelemetry, and local log/trace/metric viewers.",
         "📡",
     ),
     (
-        "database-tooling",
-        "Database & Migration Tooling",
-        "Schema-as-code and migration runners that evolve databases safely across environments.",
+        "containers-and-iac",
+        "Containers, Local Dev, Sandboxes & IaC",
+        "Container runtimes and builders, K8s dev loops, Nix/devcontainers, sandboxes, and IaC tools.",
+        "📦",
+    ),
+    (
+        "cicd",
+        "CI/CD & Release Automation",
+        "Programmable CI, local runners, release/changelog automation, and GitOps deployment tools.",
+        "🚀",
+    ),
+    (
+        "package-managers",
+        "Package Managers & Supply-Chain Security",
+        "Language and system package managers plus SBOM, signing, provenance, and vulnerability scanners.",
+        "📚",
+    ),
+    (
+        "databases-apis-network",
+        "Databases, APIs & Network Dev Tools",
+        "Migrations, schema tooling, DB CLIs/TUIs, HTTP/gRPC/GraphQL clients, mocks, and tunnels.",
         "🗄️",
+    ),
+    (
+        "docs-diagramming",
+        "Docs & Diagramming",
+        "Static doc sites, OpenAPI generators, diagram-as-code, and interactive developer runbooks.",
+        "📝",
     ),
 ]
 
-REPO_SLUG = "will-garrett/development-tooling"
+REPO_SLUG = "will-garrett/awesome-dev-tooling"
 WORKFLOW_FILE = "validate.yml"
-BANNER_DARK = ROOT / "assets" / "banner-dark.svg"
-BANNER_LIGHT = ROOT / "assets" / "banner-light.svg"
+BANNER_JPG = ROOT / "assets" / "banner.jpg"
 STACK_MAP_DARK = ROOT / "assets" / "stack-map-dark.svg"
 STACK_MAP_LIGHT = ROOT / "assets" / "stack-map-light.svg"
 SVG_FONT = (
@@ -118,53 +123,55 @@ ECOSYSTEM_LABELS: list[tuple[str, str]] = [
 STACK_LAYERS: list[tuple[str, str, list[tuple[str, str]]]] = [
     (
         "author",
-        "Author & Setup",
+        "Author & Edit",
         [
-            ("localDev", "Local Dev"),
-            ("cli", "CLI & Terminal"),
-            ("packages", "Package Managers"),
+            ("cli", "CLIs & Terminal"),
+            ("editors", "Editors & IDEs"),
+            ("gitReview", "Git & VCS"),
         ],
     ),
     (
-        "build",
+        "quality",
         "Build & Quality",
         [
             ("buildSystems", "Build Systems"),
-            ("linters", "Linters & Formatters"),
+            ("linters", "Linters & Analysis"),
             ("testing", "Testing"),
         ],
     ),
     (
-        "ship",
-        "Ship & Collaborate",
+        "deliver",
+        "Ship & Run",
         [
-            ("gitReview", "Git & Review"),
-            ("cicd", "CI/CD"),
             ("containers", "Containers & IaC"),
+            ("cicd", "CI/CD & Release"),
+            ("packages", "Packages & Supply"),
         ],
     ),
     (
         "operate",
-        "Operate & Data",
+        "Observe & Document",
         [
-            ("profiling", "Profiling & Debug"),
-            ("database", "Database Tooling"),
+            ("profiling", "Debug & Observability"),
+            ("databases", "Databases & APIs"),
+            ("docs", "Docs & Diagrams"),
         ],
     ),
 ]
 
 STACK_NODE_SECTIONS: dict[str, str] = {
-    "localDev": "local-dev-environments",
     "cli": "cli-and-terminal",
-    "packages": "package-managers",
+    "editors": "editors-ides",
+    "gitReview": "git-and-code-review",
     "buildSystems": "build-systems",
     "linters": "linters-and-formatters",
     "testing": "testing",
-    "gitReview": "git-and-code-review",
-    "cicd": "cicd",
     "containers": "containers-and-iac",
+    "cicd": "cicd",
+    "packages": "package-managers",
     "profiling": "profiling-debugging",
-    "database": "database-tooling",
+    "databases": "databases-apis-network",
+    "docs": "docs-diagramming",
 }
 
 STACK_MAP_THEMES: dict[str, dict[str, object]] = {
@@ -557,11 +564,7 @@ def _hero_lines(entries: list[dict], section_count: int) -> list[str]:
         "",
         '<div align="center">',
         "",
-        "<picture>",
-        '  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">',
-        '  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">',
-        '  <img alt="development-tooling" src="assets/banner-light.svg" width="100%">',
-        "</picture>",
+        '<img alt="Awesome Dev Tooling" src="assets/banner.jpg" width="100%">',
         "",
         "[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)",
         f"[![Entries]({entries_badge})](#explore)",
@@ -569,7 +572,7 @@ def _hero_lines(entries: list[dict], section_count: int) -> list[str]:
         f"[![Validate]({workflow_badge})]({workflow_page})",
         f"[![Updated]({updated_badge})](#breakdown)",
         "",
-        "A curated directory of developer tooling, organized by what each project is for. Each link goes to the project itself.",
+        "A curated list of high-signal developer tooling across the modern software stack. Each link goes to the project itself.",
         "",
         "[Explore](#explore) · [Stack map](#architecture) · [Breakdown](#breakdown) · [Contributing](CONTRIBUTING.md)",
         "",
@@ -792,7 +795,7 @@ def _architecture_lines(data: dict) -> list[str]:
         "",
         "## 🗺️ Dev Tooling Stack Map",
         "",
-        "The directory follows the stack from authoring and local setup through build quality, shipping, and operations.",
+        "The list follows the stack from authoring and editing through build quality, shipping, and observability.",
         "",
         "<picture>",
         '  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-map-dark.svg">',
@@ -939,9 +942,10 @@ def validate_repository(root: Path | None = None) -> list[str]:
     else:
         errors.append("CHANGELOG.md: missing")
     errors.extend(sync_errors(data))
-    for banner in (BANNER_DARK, BANNER_LIGHT):
-        if not banner.is_file():
-            errors.append(f"{banner.relative_to(ROOT)}: missing banner asset")
+    if not BANNER_JPG.is_file():
+        errors.append(f"{BANNER_JPG.relative_to(ROOT)}: missing banner asset")
+    elif BANNER_JPG.stat().st_size < 1024:
+        errors.append(f"{BANNER_JPG.relative_to(ROOT)}: banner asset looks empty")
     return errors
 
 
