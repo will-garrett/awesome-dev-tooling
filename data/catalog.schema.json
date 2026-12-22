@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/will-garrett/development-tooling/blob/master/data/catalog.schema.json",
+  "title": "development-tooling catalog",
+  "description": "Source of truth for the development-tooling directory. scripts/validate.py enforces this schema, including format, pattern, enum, and additionalProperties, and rejects meta awesome-* list URLs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "entries"],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "integer",
+      "const": 2
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "section",
+        "ecosystem",
+        "category",
+        "url",
+        "description",
+        "tags",
+        "added_date",
+        "updated_date",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "minLength": 3,
+          "maxLength": 80
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "section": {
+          "type": "string",
+          "enum": [
+            "cicd",
+            "build-systems",
+            "containers-and-iac",
+            "local-dev-environments",
+            "cli-and-terminal",
+            "testing",
+            "linters-and-formatters",
+            "package-managers",
+            "git-and-code-review",
+            "profiling-debugging",
+            "database-tooling"
+          ]
+        },
+        "ecosystem": {
+          "type": "string",
+          "enum": [
+            "polyglot",
+            "javascript",
+            "python",
+            "go",
+            "rust",
+            "cloud-native"
+          ]
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "cli",
+            "framework",
+            "engine",
+            "platform",
+            "tool",
+            "library",
+            "plugin",
+            "runtime"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "minLength": 12,
+          "maxLength": 300
+        },
+        "repo_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "minLength": 12,
+          "maxLength": 300
+        },
+        "description": {
+          "type": "string",
+          "minLength": 40,
+          "maxLength": 280
+        },
+        "tags": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "minLength": 2,
+            "maxLength": 32
+          }
+        },
+        "added_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "updated_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "beta", "deprecated"]
+        }
+      }
+    }
+  }
+}
