@@ -379,7 +379,7 @@ class RenderTests(unittest.TestCase):
         self.assertEqual(dagger["url"], "https://github.com/dagger/dagger")
         self.assertEqual(dagger["section"], "cicd")
         self.assertGreaterEqual(len(entries), 100)
-        self.assertLessEqual(len(entries), 140)
+        self.assertLessEqual(len(entries), 200)
 
     def test_sync_detects_readme_drift(self) -> None:
         original = catalog.README_PATH.read_text(encoding="utf-8")

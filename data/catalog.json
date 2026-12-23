@@ -273,6 +273,61 @@
       "status": "active"
     },
     {
+      "id": "ghostty",
+      "name": "Ghostty",
+      "section": "cli-and-terminal",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/ghostty-org/ghostty",
+      "description": "Native GPU-accelerated terminal emulator written in Zig that pairs platform-native UI with standards-compliant rendering and an embeddable libghostty core.",
+      "tags": [
+        "terminal",
+        "zig",
+        "gpu",
+        "emulator"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "atuin",
+      "name": "Atuin",
+      "section": "cli-and-terminal",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/atuinsh/atuin",
+      "description": "SQLite-backed shell history manager that replaces Ctrl-R with full-screen search filtered by directory, host, exit status, and duration, with optional encrypted sync.",
+      "tags": [
+        "shell",
+        "history",
+        "sqlite",
+        "sync",
+        "cli"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "yazi",
+      "name": "Yazi",
+      "section": "cli-and-terminal",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/sxyazi/yazi",
+      "description": "Asynchronous terminal file manager built in Rust with non-blocking I/O, prioritized background task scheduling, and multi-protocol inline image previews.",
+      "tags": [
+        "file-manager",
+        "tui",
+        "async",
+        "cli"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
       "id": "neovim",
       "name": "Neovim",
       "section": "editors-ides",
@@ -450,6 +505,24 @@
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "basedpyright",
+      "name": "basedpyright",
+      "section": "editors-ides",
+      "ecosystem": "python",
+      "category": "tool",
+      "url": "https://github.com/DetachHead/basedpyright",
+      "description": "Community-maintained fork of Pyright adding stricter default type-checking rules, inlay hints, and open-source Pylance-style language server features.",
+      "tags": [
+        "python",
+        "lsp",
+        "type-checker",
+        "ide"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
       "status": "active"
     },
     {
@@ -633,6 +706,43 @@
       "status": "active"
     },
     {
+      "id": "ninja",
+      "name": "Ninja",
+      "section": "build-systems",
+      "ecosystem": "polyglot",
+      "category": "engine",
+      "url": "https://github.com/ninja-build/ninja",
+      "description": "Minimalist, low-overhead build executor designed as a fast target backend for generators like CMake and Meson to keep incremental rebuilds sub-second.",
+      "tags": [
+        "build",
+        "incremental",
+        "cpp",
+        "backend"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "sccache",
+      "name": "sccache",
+      "section": "build-systems",
+      "ecosystem": "rust",
+      "category": "tool",
+      "url": "https://github.com/mozilla/sccache",
+      "description": "Compiler wrapper that caches Rust, C, and C++ build artifacts locally or across shared cloud object storage backends to accelerate CI and team builds.",
+      "tags": [
+        "cache",
+        "compiler",
+        "rust",
+        "cpp",
+        "ci"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
       "id": "lazygit",
       "name": "lazygit",
       "section": "git-and-code-review",
@@ -810,6 +920,24 @@
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "git-cliff",
+      "name": "git-cliff",
+      "section": "git-and-code-review",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/orhun/git-cliff",
+      "description": "Configurable changelog generator that parses Git commit history using Conventional Commits and custom Tera templates to produce release notes.",
+      "tags": [
+        "git",
+        "changelog",
+        "releases",
+        "cli"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
       "status": "active"
     },
     {
@@ -1011,6 +1139,42 @@
       "status": "active"
     },
     {
+      "id": "hyperfine",
+      "name": "hyperfine",
+      "section": "testing",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/sharkdp/hyperfine",
+      "description": "Command-line benchmarking harness with statistical outlier detection, warmup runs, parameterized sweeps, and structured Markdown/JSON export.",
+      "tags": [
+        "benchmarking",
+        "performance",
+        "cli",
+        "statistics"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "cargo-nextest",
+      "name": "cargo-nextest",
+      "section": "testing",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/nextest-rs/nextest",
+      "description": "Process-per-test Cargo test runner with parallel execution, flaky-test retries, JUnit output, and partitioned CI runs for faster Rust test suites.",
+      "tags": [
+        "rust",
+        "testing",
+        "cargo",
+        "ci"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
       "id": "ruff",
       "name": "Ruff",
       "section": "linters-and-formatters",
@@ -1209,6 +1373,24 @@
       "status": "active"
     },
     {
+      "id": "astral-ty",
+      "name": "ty",
+      "section": "linters-and-formatters",
+      "ecosystem": "python",
+      "category": "cli",
+      "url": "https://github.com/astral-sh/ty",
+      "description": "Rust-based Python type checker and language server from Astral engineered for incremental diagnostics on large codebases.",
+      "tags": [
+        "python",
+        "type-checker",
+        "lsp",
+        "static-analysis"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
       "id": "opentelemetry-collector",
       "name": "OpenTelemetry Collector",
       "section": "profiling-debugging",
@@ -1386,6 +1568,42 @@
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "bpftrace",
+      "name": "bpftrace",
+      "section": "profiling-debugging",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/bpftrace/bpftrace",
+      "description": "High-level eBPF tracing language and CLI backed by LLVM and libbpf for low-overhead kernel and user-space probes on live Linux systems.",
+      "tags": [
+        "ebpf",
+        "tracing",
+        "linux",
+        "profiling"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "tracy",
+      "name": "Tracy",
+      "section": "profiling-debugging",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/wolfpld/tracy",
+      "description": "Real-time hybrid instrumentation and sampling profiler with nanosecond resolution, remote telemetry capture, and GPU/memory timeline inspection.",
+      "tags": [
+        "profiler",
+        "performance",
+        "telemetry",
+        "cpp"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
       "status": "active"
     },
     {
@@ -1677,6 +1895,24 @@
       "status": "active"
     },
     {
+      "id": "k9s",
+      "name": "K9s",
+      "section": "containers-and-iac",
+      "ecosystem": "cloud-native",
+      "category": "cli",
+      "url": "https://github.com/derailed/k9s",
+      "description": "Interactive terminal UI for navigating, inspecting, and managing live Kubernetes clusters with continuous resource watching and keyboard-driven workflows.",
+      "tags": [
+        "kubernetes",
+        "tui",
+        "cluster",
+        "cli"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
       "id": "dagger",
       "name": "Dagger",
       "section": "cicd",
@@ -1854,6 +2090,24 @@
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "zizmor",
+      "name": "zizmor",
+      "section": "cicd",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/zizmorcore/zizmor",
+      "description": "Static security analyzer for GitHub Actions, Dependabot, and pre-commit configs that detects template injection, excessive permissions, and credential leaks.",
+      "tags": [
+        "github-actions",
+        "security",
+        "static-analysis",
+        "cicd"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
       "status": "active"
     },
     {
@@ -2070,6 +2324,42 @@
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "pixi",
+      "name": "pixi",
+      "section": "package-managers",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/prefix-dev/pixi",
+      "description": "Cross-platform multi-language package manager and task runner built on the conda and PyPI ecosystems with reproducible lockfiles and Cargo-like ergonomics.",
+      "tags": [
+        "package-manager",
+        "conda",
+        "lockfile",
+        "python"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "osv-scanner",
+      "name": "OSV-Scanner",
+      "section": "package-managers",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/google/osv-scanner",
+      "description": "Open-source vulnerability scanner from Google that matches project lockfiles and SBOMs against the OSV database via OSV-Scalibr.",
+      "tags": [
+        "security",
+        "vulnerability",
+        "supply-chain",
+        "sbom"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
       "status": "active"
     },
     {
@@ -2307,6 +2597,24 @@
       "status": "active"
     },
     {
+      "id": "hurl",
+      "name": "Hurl",
+      "section": "databases-apis-network",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/Orange-OpenSource/hurl",
+      "description": "Plain-text HTTP runner and API integration testing CLI powered by libcurl that chains requests, captures response values, and asserts on headers and bodies.",
+      "tags": [
+        "http",
+        "api-testing",
+        "curl",
+        "cli"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
       "id": "docusaurus",
       "name": "Docusaurus",
       "section": "docs-diagramming",
@@ -2484,6 +2792,24 @@
       ],
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "typst",
+      "name": "Typst",
+      "section": "docs-diagramming",
+      "ecosystem": "rust",
+      "category": "tool",
+      "url": "https://github.com/typst/typst",
+      "description": "Fast markup-based typesetting compiler with an integrated scripting language, math layout, and incremental compilation as a modern alternative to LaTeX.",
+      "tags": [
+        "typesetting",
+        "docs",
+        "pdf",
+        "markup"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
       "status": "active"
     }
   ]
