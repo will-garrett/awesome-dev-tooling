@@ -122,6 +122,8 @@ The list follows the stack from authoring and editing through build quality, shi
 
 ## 🧱 Build Systems & Task Runners
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
+
 *12 entries · Monorepo build systems, polyglot cache engines, and task runners that turn source into artifacts.*
 
 - **[Bazel](https://github.com/bazelbuild/bazel)** - Hermetic, multi-language build system with fine-grained caching and remote execution for large monorepos and reproducible CI builds. (`build`, `monorepo`, `caching`, `hermetic`)
