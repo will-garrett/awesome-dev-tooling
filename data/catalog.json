@@ -328,6 +328,60 @@
       "status": "active"
     },
     {
+      "id": "lnav",
+      "name": "lnav",
+      "section": "cli-and-terminal",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/tstack/lnav",
+      "description": "Terminal log viewer that merges, timestamps-sorts, and highlights many log files at once, with SQL queries over parsed log fields.",
+      "tags": [
+        "logs",
+        "viewer",
+        "sql",
+        "terminal"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "dust",
+      "name": "dust",
+      "section": "cli-and-terminal",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/bootandy/dust",
+      "description": "Disk-usage explorer that prints a proportional bar tree of the biggest directories, a faster-to-read replacement for du.",
+      "tags": [
+        "disk-usage",
+        "files",
+        "cli",
+        "du"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "btop",
+      "name": "btop",
+      "section": "cli-and-terminal",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/aristocratos/btop",
+      "description": "Full-screen resource monitor for CPU, memory, disks, network, GPUs, and processes with mouse support and themes.",
+      "tags": [
+        "monitoring",
+        "processes",
+        "tui",
+        "system"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
       "id": "neovim",
       "name": "Neovim",
       "section": "editors-ides",
@@ -621,7 +675,7 @@
       "section": "build-systems",
       "ecosystem": "rust",
       "category": "engine",
-      "url": "https://github.com/facebook/buck2",
+      "url": "https://github.com/meta/buck2",
       "description": "Next-generation hermetic build system from Meta with a Starlark dialect, remote execution, and strong incrementality.",
       "tags": [
         "build",
@@ -630,7 +684,7 @@
         "monorepo"
       ],
       "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
+      "updated_date": "2026-12-29",
       "status": "active"
     },
     {
@@ -740,6 +794,24 @@
       ],
       "added_date": "2026-12-23",
       "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "ccache",
+      "name": "ccache",
+      "section": "build-systems",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/ccache/ccache",
+      "description": "Compiler cache for C, C++, and Objective-C that reuses previous object files to cut rebuild times locally and in CI.",
+      "tags": [
+        "cache",
+        "compiler",
+        "cpp",
+        "ci"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
       "status": "active"
     },
     {
@@ -941,6 +1013,24 @@
       "status": "active"
     },
     {
+      "id": "sapling",
+      "name": "Sapling",
+      "section": "git-and-code-review",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/meta/sapling",
+      "description": "Meta's source-control client with stacked commits, smartlog, and undo, usable on top of existing Git repositories.",
+      "tags": [
+        "vcs",
+        "git",
+        "stacked-commits",
+        "undo"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
       "id": "playwright",
       "name": "Playwright",
       "section": "testing",
@@ -1090,7 +1180,7 @@
       "section": "testing",
       "ecosystem": "rust",
       "category": "library",
-      "url": "https://github.com/bheisler/criterion.rs",
+      "url": "https://github.com/criterion-rs/criterion.rs",
       "description": "Statistics-driven Rust benchmarking library that detects performance regressions with reliable measurement harnesses.",
       "tags": [
         "benchmark",
@@ -1099,7 +1189,7 @@
         "library"
       ],
       "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
+      "updated_date": "2026-12-29",
       "status": "active"
     },
     {
@@ -1172,6 +1262,42 @@
       ],
       "added_date": "2026-12-23",
       "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "vegeta",
+      "name": "Vegeta",
+      "section": "testing",
+      "ecosystem": "go",
+      "category": "tool",
+      "url": "https://github.com/tsenart/vegeta",
+      "description": "Constant-rate HTTP load generator usable as a CLI or Go library, with latency histograms and plot output.",
+      "tags": [
+        "load-testing",
+        "http",
+        "performance",
+        "golang"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "stryker-js",
+      "name": "StrykerJS",
+      "section": "testing",
+      "ecosystem": "javascript",
+      "category": "framework",
+      "url": "https://github.com/stryker-mutator/stryker-js",
+      "description": "Mutation-testing framework for JavaScript and TypeScript that measures how well a test suite catches injected bugs.",
+      "tags": [
+        "mutation-testing",
+        "javascript",
+        "typescript",
+        "testing"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
       "status": "active"
     },
     {
@@ -1391,6 +1517,60 @@
       "status": "active"
     },
     {
+      "id": "actionlint",
+      "name": "actionlint",
+      "section": "linters-and-formatters",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/rhysd/actionlint",
+      "description": "Static checker for GitHub Actions workflows that catches expression, type, and embedded shell-script errors before pushing.",
+      "tags": [
+        "github-actions",
+        "lint",
+        "ci",
+        "static-analysis"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "typos",
+      "name": "typos",
+      "section": "linters-and-formatters",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/crate-ci/typos",
+      "description": "Low-false-positive spell checker for source code and docs, fast enough to gate every commit in CI.",
+      "tags": [
+        "spellcheck",
+        "lint",
+        "docs",
+        "ci"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "sqlfluff",
+      "name": "SQLFluff",
+      "section": "linters-and-formatters",
+      "ecosystem": "python",
+      "category": "cli",
+      "url": "https://github.com/sqlfluff/sqlfluff",
+      "description": "Dialect-aware SQL linter and formatter that understands Jinja/dbt templating.",
+      "tags": [
+        "sql",
+        "lint",
+        "format",
+        "dbt"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
       "id": "opentelemetry-collector",
       "name": "OpenTelemetry Collector",
       "section": "profiling-debugging",
@@ -1607,6 +1787,60 @@
       "status": "active"
     },
     {
+      "id": "py-spy",
+      "name": "py-spy",
+      "section": "profiling-debugging",
+      "ecosystem": "python",
+      "category": "tool",
+      "url": "https://github.com/benfred/py-spy",
+      "description": "Sampling profiler that attaches to running Python processes without code changes and emits flame graphs or live top views.",
+      "tags": [
+        "profiling",
+        "python",
+        "flamegraph",
+        "sampling"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "samply",
+      "name": "samply",
+      "section": "profiling-debugging",
+      "ecosystem": "rust",
+      "category": "cli",
+      "url": "https://github.com/mstange/samply",
+      "description": "Cross-platform command-line sampling profiler that opens recordings in the Firefox Profiler UI.",
+      "tags": [
+        "profiling",
+        "sampling",
+        "firefox",
+        "cli"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "rr-debugger",
+      "name": "rr",
+      "section": "profiling-debugging",
+      "ecosystem": "polyglot",
+      "category": "tool",
+      "url": "https://github.com/rr-debugger/rr",
+      "description": "Record-and-replay debugger for Linux that lets gdb step backward through a deterministic recording of a failing run.",
+      "tags": [
+        "debugger",
+        "record-replay",
+        "linux",
+        "gdb"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
       "id": "terraform",
       "name": "Terraform",
       "section": "containers-and-iac",
@@ -1648,7 +1882,7 @@
       "section": "containers-and-iac",
       "ecosystem": "polyglot",
       "category": "runtime",
-      "url": "https://github.com/containers/podman",
+      "url": "https://github.com/podman-container-tools/podman",
       "description": "Daemonless OCI container and pod manager with Docker-compatible commands, rootless mode, and Kubernetes YAML generation.",
       "tags": [
         "containers",
@@ -1657,7 +1891,7 @@
         "pods"
       ],
       "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
+      "updated_date": "2026-12-29",
       "status": "active"
     },
     {
@@ -1702,7 +1936,7 @@
       "section": "containers-and-iac",
       "ecosystem": "polyglot",
       "category": "cli",
-      "url": "https://github.com/containers/buildah",
+      "url": "https://github.com/podman-container-tools/buildah",
       "description": "Tool that builds OCI container images without requiring a full container runtime daemon, useful for rootless and CI builds.",
       "tags": [
         "containers",
@@ -1711,7 +1945,7 @@
         "build"
       ],
       "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
+      "updated_date": "2026-12-29",
       "status": "active"
     },
     {
@@ -1913,6 +2147,60 @@
       "status": "active"
     },
     {
+      "id": "lima",
+      "name": "Lima",
+      "section": "containers-and-iac",
+      "ecosystem": "polyglot",
+      "category": "cli",
+      "url": "https://github.com/lima-vm/lima",
+      "description": "Launches lightweight Linux VMs on macOS and Linux with file sharing and port forwarding, commonly used to run containerd or Docker.",
+      "tags": [
+        "vm",
+        "containers",
+        "local-dev",
+        "macos"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "dive",
+      "name": "dive",
+      "section": "containers-and-iac",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/wagoodman/dive",
+      "description": "Image-layer inspector that shows what each container layer adds and estimates wasted space.",
+      "tags": [
+        "containers",
+        "images",
+        "layers",
+        "inspection"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "skaffold",
+      "name": "Skaffold",
+      "section": "containers-and-iac",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/GoogleContainerTools/skaffold",
+      "description": "Inner-loop tool that rebuilds, redeploys, and syncs files to Kubernetes as you edit code.",
+      "tags": [
+        "kubernetes",
+        "local-dev",
+        "hot-reload",
+        "containers"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
       "id": "dagger",
       "name": "Dagger",
       "section": "cicd",
@@ -2108,6 +2396,42 @@
       ],
       "added_date": "2026-12-23",
       "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "renovate",
+      "name": "Renovate",
+      "section": "cicd",
+      "ecosystem": "javascript",
+      "category": "tool",
+      "url": "https://github.com/renovatebot/renovate",
+      "description": "Self-hostable dependency update bot that opens grouped, scheduled upgrade PRs across many package managers and platforms.",
+      "tags": [
+        "dependencies",
+        "updates",
+        "bot",
+        "cicd"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "release-please",
+      "name": "release-please",
+      "section": "cicd",
+      "ecosystem": "javascript",
+      "category": "cli",
+      "url": "https://github.com/googleapis/release-please",
+      "description": "Maintains a release PR from Conventional Commits that bumps versions, writes changelogs, and tags releases on merge.",
+      "tags": [
+        "release",
+        "changelog",
+        "conventional-commits",
+        "automation"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
       "status": "active"
     },
     {
@@ -2363,6 +2687,43 @@
       "status": "active"
     },
     {
+      "id": "openssf-scorecard",
+      "name": "OpenSSF Scorecard",
+      "section": "package-managers",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/ossf/scorecard",
+      "description": "Scores a repository's security practices (branch protection, pinned deps, signed releases, etc.) to assess supply-chain risk.",
+      "tags": [
+        "security",
+        "supply-chain",
+        "scoring",
+        "repository"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "cargo-deny",
+      "name": "cargo-deny",
+      "section": "package-managers",
+      "ecosystem": "rust",
+      "category": "plugin",
+      "url": "https://github.com/EmbarkStudios/cargo-deny",
+      "description": "Cargo plugin that checks Rust dependency graphs for advisories, disallowed licenses, banned crates, and untrusted sources.",
+      "tags": [
+        "rust",
+        "cargo",
+        "licenses",
+        "security",
+        "advisories"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
       "id": "atlas",
       "name": "Atlas",
       "section": "databases-apis-network",
@@ -2615,12 +2976,48 @@
       "status": "active"
     },
     {
+      "id": "usql",
+      "name": "usql",
+      "section": "databases-apis-network",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/xo/usql",
+      "description": "Single psql-style CLI that connects to PostgreSQL, MySQL, SQLite, SQL Server, and dozens of other databases.",
+      "tags": [
+        "sql",
+        "database",
+        "cli",
+        "multi-db"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "dbmate",
+      "name": "dbmate",
+      "section": "databases-apis-network",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/amacneil/dbmate",
+      "description": "Framework-agnostic, plain-SQL schema migration tool distributed as a single binary.",
+      "tags": [
+        "migrations",
+        "sql",
+        "schema",
+        "cli"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
       "id": "docusaurus",
       "name": "Docusaurus",
       "section": "docs-diagramming",
       "ecosystem": "javascript",
       "category": "framework",
-      "url": "https://github.com/facebook/docusaurus",
+      "url": "https://github.com/meta/docusaurus",
       "description": "Static site generator optimized for documentation sites, with versioning, search, and React-based theming out of the box.",
       "tags": [
         "docs",
@@ -2629,7 +3026,7 @@
         "versioning"
       ],
       "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
+      "updated_date": "2026-12-29",
       "status": "active"
     },
     {
@@ -2710,7 +3107,7 @@
       "section": "docs-diagramming",
       "ecosystem": "go",
       "category": "cli",
-      "url": "https://github.com/terrastruct/d2",
+      "url": "https://github.com/d2lang/d2",
       "description": "Modern diagram-as-code language and CLI that compiles declarative text into clean software architecture diagrams.",
       "tags": [
         "diagrams",
@@ -2719,7 +3116,7 @@
         "cli"
       ],
       "added_date": "2026-12-22",
-      "updated_date": "2026-12-22",
+      "updated_date": "2026-12-29",
       "status": "active"
     },
     {
@@ -2810,6 +3207,42 @@
       ],
       "added_date": "2026-12-23",
       "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "vale",
+      "name": "Vale",
+      "section": "docs-diagramming",
+      "ecosystem": "go",
+      "category": "cli",
+      "url": "https://github.com/vale-cli/vale",
+      "description": "Markup-aware prose linter that enforces custom editorial style guides in Markdown, AsciiDoc, and reStructuredText.",
+      "tags": [
+        "prose",
+        "lint",
+        "docs",
+        "style"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "redoc",
+      "name": "Redoc",
+      "section": "docs-diagramming",
+      "ecosystem": "javascript",
+      "category": "tool",
+      "url": "https://github.com/Redocly/redoc",
+      "description": "Renders OpenAPI definitions into a three-panel, searchable API reference site.",
+      "tags": [
+        "openapi",
+        "api-docs",
+        "documentation",
+        "ui"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
       "status": "active"
     }
   ]

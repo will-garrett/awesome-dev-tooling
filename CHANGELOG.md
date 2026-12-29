@@ -3,6 +3,26 @@
 Dates in this file match `added_date` and `updated_date` values in `data/catalog.json`.
 The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
+## 2026-12-29
+
+### Added
+
+- lnav, dust, and btop under CLIs, Shells & Terminal Tools.
+- ccache under Build Systems & Task Runners.
+- Sapling under Git, VCS & Code Review.
+- Vegeta and StrykerJS under Testing & Benchmarking.
+- actionlint, typos, and SQLFluff under Linters, Formatters & Static Analysis.
+- py-spy, samply, and rr under Debugging, Profiling & Observability.
+- Lima, dive, and Skaffold under Containers, Local Dev, Sandboxes & IaC.
+- Renovate and release-please under CI/CD & Release Automation.
+- OpenSSF Scorecard and cargo-deny under Package Managers & Supply-Chain Security.
+- usql and dbmate under Databases, APIs & Network Dev Tools.
+- Vale and Redoc under Docs & Diagramming.
+
+### Changed
+
+- Updated canonical repository URLs after upstream moves: Buck2 and Docusaurus (`facebook` → `meta`), Podman and Buildah (`containers` → `podman-container-tools`), D2 (`terrastruct` → `d2lang`), and Criterion.rs (`bheisler` → `criterion-rs`).
+
 ## 2026-12-23
 
 ### Added
